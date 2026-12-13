@@ -440,7 +440,7 @@ metadata:
 
 
 def cmd_check(a):
-    p = Path(a.path).expanduser()
+    p = Path(a.path).expanduser().resolve()
     folder = p.parent if p.name == "SKILL.md" else p
     sm = folder / "SKILL.md"
     if not sm.exists():
@@ -448,7 +448,7 @@ def cmd_check(a):
     files = {str(f.relative_to(folder)).replace("\\", "/") for f in folder.rglob("*") if f.is_file()}
     text = sm.read_text(encoding="utf-8", errors="replace")
     v = core.validate(text, "", files)
-    todo = len(re.findall(r"\bTODO\b", text))
+    todo = len(re.findall(r"\bTODO:", text))
     if todo:
         v["errors"].append(f"{todo} TODO placeholders left")
         v["ok"] = False
