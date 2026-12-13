@@ -58,7 +58,9 @@ def run_git(args, cwd=None, timeout=600):
 # --------------------------------------------------------------------------- data
 def repo_root():
     """The claude-skill-library checkout this skill lives in, if any."""
-    cands = [HERE.parent.parent, Path.home() / ".claude" / "claude-skill-library"]
+    cwd = Path.cwd()
+    cands = [HERE.parent.parent, Path.home() / ".claude" / "claude-skill-library", cwd,
+             cwd / "claude-skill-library", cwd.parent / "claude-skill-library"]
     if os.environ.get("SKILL_LIBRARY_REPO_DIR"):
         cands.insert(0, Path(os.environ["SKILL_LIBRARY_REPO_DIR"]).expanduser())
     for p in cands:

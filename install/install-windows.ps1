@@ -48,6 +48,7 @@ $Stamp = Get-Date -Format 'yyyyMMdd-HHmmss'
 function Say($msg, $color = 'Gray') { Write-Host $msg -ForegroundColor $color }
 
 function Find-Python {
+    $ErrorActionPreference = 'Continue'
     foreach ($c in @(@('py', '-3'), @('python'), @('python3'))) {
         if (Get-Command $c[0] -ErrorAction SilentlyContinue) {
             $rest = @($c | Select-Object -Skip 1)
@@ -61,6 +62,7 @@ function Find-Python {
 }
 
 function Invoke-Lib([string[]]$LibArgs) {
+    $ErrorActionPreference = 'Continue'   # Windows PowerShell 5.1 would stop on any stderr line
     $rest = @($Python | Select-Object -Skip 1)
     $out = & $Python[0] @rest (Join-Path $LibDir 'lib.py') @LibArgs 2>&1
     return @($out | ForEach-Object { "$_" })
