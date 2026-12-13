@@ -1,7 +1,11 @@
 {
- "since": null,
+ "since": "2026-12-13T15:34:18+00:00",
  "new_repos": [],
  "new_skills": [],
  "removed_skills": [],
- "changed_skills": []
+ "changed_skills": [
+  "ffroliva/gflow-cli:plugins/gflow/skills/gflow-cli",
+  "ffroliva/gflow-cli:skills/gflow-cli",
+  "samuelgursky/davinci-resolve-mcp:docs"
+ ]
 }

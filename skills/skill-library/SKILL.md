@@ -32,21 +32,21 @@ Tell the user in one line which skill you loaded (name and id) so they can see w
 <!-- TEAMS:START -->
 | Team | Covers | Skills | Verified | Examples |
 |---|---|---|---|---|
-| `design` | Design, UI & Brand | 1,597 | 909 | algorithmic-art, brand-guidelines, canvas-design, egm-bootstrap, egm-draft |
-| `video` | Video, Motion & Animation | 916 | 531 | canopy-part-title, changelog-video, cut-the-curve, hyperframes, hyperframes-cli |
+| `design` | Design, UI & Brand | 1,602 | 912 | algorithmic-art, brand-guidelines, canvas-design, frontend-design, gemini-frontend-design |
+| `video` | Video, Motion & Animation | 917 | 531 | canopy-part-title, changelog-video, cut-the-curve, hyperframes, hyperframes-cli |
 | `3d-games` | 3D, Games & CAD | 599 | 390 | blender-addon-development, blender-asset-qa, blender-camera-framing, blender-character-rigging, blender-clothing |
-| `media` | Image, Audio & Music | 363 | 230 | genie-4-live-world, writing-guidelines, 9router, 9router-image, 9router-stt |
-| `marketing` | Marketing, SEO & Social | 623 | 368 | ad-library-teardown, ads, ai-seo, aso, attribution |
-| `coding` | Coding & Engineering Workflow | 2,834 | 1,747 | chrome-devtools-cli, context7-cli, context7-mcp, cookie-debugging, debug-optimize-lcp |
-| `security` | Security & Pentesting | 281 | 164 | security-audit, security-ownership-map, security-threat-model, security-and-hardening, writing-beats |
-| `memory` | Memory, Notes & Knowledge | 471 | 258 | context-loader, forget, mem0-context-loader, mem0-forget, mem0-remember |
-| `research` | Research, Scraping & Data | 582 | 391 | deep-research, analytics, competitor-social-research, memory-research, product-demand-research |
-| `docs` | Docs, Office & Productivity | 650 | 475 | access, cardputer-buddy, configure, math-olympiad, office-hours |
-| `cloud` | Cloud, DevOps & Platforms | 997 | 715 | deploy-to-vercel, vercel-cli-with-tokens, vercel-optimize, cloudflare-app-bootstrap, cloudflare-one |
-| `agents` | AI Agents, LLMs & ML | 2,012 | 1,460 | agent-experience, agent-lightning, dsh-cua-macos-signing, dsh-error-handling, dsh-pre-push-checks |
-| `finance` | Finance & Trading | 238 | 192 | trader-alerts, trader-analyst, trader-broker, trader-budget, trader-entry |
-| `business` | Business, Career & Strategy | 587 | 382 | discernment-nudge, doc-coauthoring, egm, egm-brainstorm, egm-in-chat |
-| `misc` | Misc & Utilities | 786 | 374 | council-scoreboard, fleet-doctor-activity-share, fleet-doctor-audit, fleet-doctor-fix-library, ask-matt |
+| `media` | Image, Audio & Music | 361 | 226 | genie-4-live-world, 9router, 9router-image, 9router-stt, 9router-tts |
+| `marketing` | Marketing, SEO & Social | 631 | 373 | ad-library-teardown, ads, ai-seo, aso, attribution |
+| `coding` | Coding & Engineering Workflow | 2,855 | 1,770 | chrome-devtools-cli, context7-cli, context7-mcp, cookie-debugging, debug-optimize-lcp |
+| `security` | Security & Pentesting | 276 | 159 | security-audit, security-ownership-map, security-threat-model, security-and-hardening, redteam-plugin-development |
+| `memory` | Memory, Notes & Knowledge | 476 | 260 | context-loader, forget, mem0-context-loader, mem0-forget, mem0-remember |
+| `research` | Research, Scraping & Data | 582 | 390 | deep-research, content-research-writer, rca, analytics, competitor-social-research |
+| `docs` | Docs, Office & Productivity | 637 | 471 | egm-drift-report, egm-review, egm-review-loop, gws-admin-reports, gws-calendar |
+| `cloud` | Cloud, DevOps & Platforms | 991 | 711 | deploy-to-vercel, vercel-cli-with-tokens, vercel-optimize, cloudflare-app-bootstrap, cloudflare-one |
+| `agents` | AI Agents, LLMs & ML | 2,012 | 1,455 | retail-product-search, retail-virtual-tryon, agents-cli-aqua, approvals, blog-writer |
+| `finance` | Finance & Trading | 237 | 193 | trader-alerts, trader-analyst, trader-broker, trader-budget, trader-entry |
+| `business` | Business, Career & Strategy | 579 | 374 | doc-coauthoring, egm-brainstorm, egm-in-chat, resume, andrej-karpathy-perspective |
+| `misc` | Misc & Utilities | 781 | 371 | council-scoreboard, fleet-doctor-activity-share, fleet-doctor-audit, fleet-doctor-fix-library, n8n:protect-endpoints |
 <!-- TEAMS:END -->
 
 ## Safety rules
