@@ -1,18 +1,17 @@
 # Teams
 
-Generated 2026-12-13 from https://go.nicksaraev.com/resources.json.
+Generated 2026-12-14 from https://go.nicksaraev.com/resources.json.
 
 ## Design, UI & Brand (`design`)
 
 UI/UX polish, frontend design, brand identity, logos, icons, posters, slides, diagrams
 
-1,602 skills, 912 verified main copies. Top picks:
+1,606 skills, 916 verified main copies. Top picks:
 
 - **algorithmic-art** — Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this wh  `anthropics/skills:skills/algorithmic-art`
 - **brand-guidelines** — Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having   `anthropics/skills:skills/brand-guidelines`
 - **canvas-design** — Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when  `anthropics/skills:skills/canvas-design`
 - **frontend-design** — Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps w  `anthropics/skills:skills/frontend-design`
-- **gemini-frontend-design** — Design and build polished websites and web apps tailored to the brief. Use when creating or redesigning web in  `google-gemini/demolab:skills/gemini-frontend-design`
 - **internal-comms** — A set of resources to help me write all kinds of internal communications, using the formats that my company li  `anthropics/skills:skills/internal-comms`
 - **pptx** — Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This include  `anthropics/skills:skills/pptx`
 - **theme-factory** — Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing page  `anthropics/skills:skills/theme-factory`
@@ -28,12 +27,13 @@ UI/UX polish, frontend design, brand identity, logos, icons, posters, slides, di
 - **stitch::extract-static-html** — Extract self-contained static HTML from a built web application or React components by inlining CSS and images  `google-labs-code/stitch-skills:plugins/stitch-design/skills/extract-static-html`
 - **stitch::manage-design-system** — Manage design systems in Stitch using MCP tools. Includes retrieval of assets, creating/updating design system  `google-labs-code/stitch-skills:plugins/stitch-design/skills/manage-design-system`
 - **stitch::react-components** — Converts Stitch designs into modular Vite and React components, or syncs/updates existing React components to   `google-labs-code/stitch-skills:plugins/stitch-build/skills/react-components`
+- **stitch::react-native** — Convert Stitch HTML designs to React Native components, or syncs/updates existing native components to align w  `google-labs-code/stitch-skills:plugins/stitch-build/skills/react-native`
 
 ## Video, Motion & Animation (`video`)
 
 Video editing and generation, motion graphics, animation, Remotion, reels, captions
 
-917 skills, 531 verified main copies. Top picks:
+923 skills, 537 verified main copies. Top picks:
 
 - **canopy-part-title** — Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variable  `heygen-com/hyperframes:registry/blocks/canopy-part-title`
 - **changelog-video** — Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated   `heygen-com/hyperframes:.agents/skills/changelog-video`
@@ -60,7 +60,7 @@ Video editing and generation, motion graphics, animation, Remotion, reels, capti
 
 Blender, Unity, Unreal, Godot, Roblox, game dev, sprites, CAD/BIM, 3D printing
 
-599 skills, 390 verified main copies. Top picks:
+601 skills, 392 verified main copies. Top picks:
 
 - **blender-addon-development** — Write or debug a Blender add-on or extension with an operator, panel, bpy.props, preferences or modal tools. U  `el4cteo/blender-skills:skills/blender-addon-development`
 - **blender-asset-qa** — Inspect a Blender mesh for z-fighting, floating parts, flipped normals, holes, UV defects, skin weights and mi  `el4cteo/blender-skills:skills/blender-asset-qa`
@@ -87,7 +87,7 @@ Blender, Unity, Unreal, Godot, Roblox, game dev, sprites, CAD/BIM, 3D printing
 
 Image generation and editing, thumbnails, music, voice, TTS, sound, podcasts
 
-361 skills, 226 verified main copies. Top picks:
+363 skills, 228 verified main copies. Top picks:
 
 - **genie-4-live-world** — Use this skill when building real-time interactive world generation and simulation apps with Genie 4 (models/g  `google-gemini/gemini-skills:skills/genie-4-live-world`
 - **9router** — Entry point for 9Router — local/remote AI gateway with OpenAI-compatible REST for chat, image, TTS, embeddings  `decolua/9router:skills/9router`
@@ -114,7 +114,7 @@ Image generation and editing, thumbnails, music, voice, TTS, sound, podcasts
 
 SEO/AEO, ads, copywriting, social media content, hooks, growth, launches
 
-631 skills, 373 verified main copies. Top picks:
+631 skills, 372 verified main copies. Top picks:
 
 - **ad-library-teardown** — Use when the user wants to analyze active ads from Meta/Facebook, Google, or LinkedIn ad libraries; tear down   `scrapecreators/social-media-research-skills:skills/ad-library-teardown`
 - **ads** — When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on t  `coreyhaines31/marketingskills:skills/ads`
@@ -141,7 +141,7 @@ SEO/AEO, ads, copywriting, social media content, hooks, growth, launches
 
 Planning, TDD, code review, debugging, refactoring, git, frameworks and languages
 
-2,855 skills, 1,770 verified main copies. Top picks:
+2,855 skills, 1,769 verified main copies. Top picks:
 
 - **chrome-devtools-cli** — Use this skill to write shell scripts or run shell commands to automate tasks in the browser or otherwise use   `chromedevtools/chrome-devtools-mcp:skills/chrome-devtools-cli`
 - **context7-cli** — Use the ctx7 CLI to fetch library documentation and configure Context7 MCP. Activate when the user mentions "c  `upstash/context7:skills/context7-cli`
@@ -222,7 +222,7 @@ Persistent memory, Obsidian and second brain, wikis, knowledge bases, context ma
 
 Deep research, web search and scraping, data analysis, SQL, RAG, reports
 
-582 skills, 390 verified main copies. Top picks:
+583 skills, 392 verified main copies. Top picks:
 
 - **deep-research** — Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search,  `google-gemini/demolab:skills/deep-research`
 - **content-research-writer** — Content research and SEO writing methodology. Guides the agent through topic research, keyword identification,  `google/adk-recipes:contrib/python/agent-skills-tutorial/app/skills/content-research-writer`
@@ -276,7 +276,7 @@ PDF, Word, Excel, PowerPoint, Google Workspace, email, calendar, documents
 
 Azure, AWS, GCP, Cloudflare, Firebase, deploys, containers, infrastructure, GPUs
 
-991 skills, 711 verified main copies. Top picks:
+990 skills, 710 verified main copies. Top picks:
 
 - **deploy-to-vercel** — Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app"  `vercel-labs/agent-skills:skills/deploy-to-vercel`
 - **vercel-cli-with-tokens** — Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using   `vercel-labs/agent-skills:skills/vercel-cli-with-tokens`
@@ -303,7 +303,7 @@ Azure, AWS, GCP, Cloudflare, Firebase, deploys, containers, infrastructure, GPUs
 
 Agent design, prompting, evals, MCP, multi-agent orchestration, model training
 
-2,012 skills, 1,455 verified main copies. Top picks:
+2,013 skills, 1,456 verified main copies. Top picks:
 
 - **retail-product-search** — Creates product search agents with semantic search and RAG on Google Cloud (Vector Search on Gemini Enterprise  `google/adk-recipes:plugins/retail/skills/product-search`
 - **retail-virtual-tryon** — Creates virtual try-on agents supporting image and video (catwalk animation) try-ons on Google Cloud (Gemini i  `google/adk-recipes:plugins/retail/skills/virtual-tryon`
