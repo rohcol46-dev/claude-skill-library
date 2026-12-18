@@ -7,7 +7,7 @@ description: Load any of 13,500+ community skills on demand, or create a missing
 
 One skill that stands in for all the others: nothing else needs to be installed, so session start stays light,
 and every skill is fetched only when a task needs it.
-<!-- STATS:START -->27,530 skills from 490 repos (11,814 verified main copies), index of 2026-12-17<!-- STATS:END -->
+<!-- STATS:START -->27,611 skills from 474 repos (11,813 verified main copies), index of 2026-12-18<!-- STATS:END -->
 
 Run the CLI that sits next to this file: `python3 <this folder>/lib.py ...` (on Windows `py -3 <this folder>\lib.py ...`).
 It needs Python 3.8+ and git, and downloads from github.com only.
@@ -32,21 +32,21 @@ Tell the user in one line which skill you loaded (name and id) so they can see w
 <!-- TEAMS:START -->
 | Team | Covers | Skills | Verified | Examples |
 |---|---|---|---|---|
-| `design` | Design, UI & Brand | 3,053 | 1,245 | algorithmic-art, brand-guidelines, canvas-design, frontend-design, internal-comms |
-| `video` | Video, Motion & Animation | 1,431 | 641 | agent-wrapped, canopy-part-title, changelog-video, cut-the-curve, hyperframes |
-| `3d-games` | 3D, Games & CAD | 1,268 | 547 | blender-addon-development, blender-asset-qa, blender-camera-framing, blender-character-rigging, blender-clothing |
-| `media` | Image, Audio & Music | 610 | 278 | genie-4-live-world, speech, transcribe, 9router, 9router-image |
-| `marketing` | Marketing, SEO & Social | 1,493 | 585 | ad-library-teardown, ads, aso, attribution, audience-research |
-| `coding` | Coding & Engineering Workflow | 6,049 | 2,505 | chrome-devtools-cli, chrome-extensions, context7-cli, context7-mcp, cookie-debugging |
-| `security` | Security & Pentesting | 824 | 275 | security-audit, define-goal, security-ownership-map, security-threat-model, redteam-plugin-development |
-| `memory` | Memory, Notes & Knowledge | 695 | 310 | context-loader, defuddle, forget, json-canvas, knap |
-| `research` | Research, Scraping & Data | 1,239 | 561 | deep-research, content-research-writer, rca, nature-academic-search, nature-citation |
-| `docs` | Docs, Office & Productivity | 1,089 | 590 | egm-drift-report, egm-review, egm-review-loop, gws-admin-reports, gws-calendar |
-| `cloud` | Cloud, DevOps & Platforms | 2,048 | 899 | cloudflare-app-bootstrap, cloudflare-one, cloudflare-one-migrations, firebase-ai-logic-basics, firebase-analytics |
-| `agents` | AI Agents, LLMs & ML | 3,716 | 1,719 | retail-product-search, retail-virtual-tryon, agents-cli-aqua, approvals, blog-writer |
-| `finance` | Finance & Trading | 466 | 250 | trader-alerts, trader-analyst, trader-broker, trader-budget, trader-entry |
-| `business` | Business, Career & Strategy | 1,371 | 593 | doc-coauthoring, egm-brainstorm, egm-in-chat, resume, andrej-karpathy-perspective |
-| `misc` | Misc & Utilities | 2,178 | 754 | n8n:protect-endpoints, instance-awareness, suggest-automations, clawhub-calculus-lobster-teacher, clawhub-fenbi |
+| `design` | Design, UI & Brand | 3,033 | 1,224 | algorithmic-art, brand-guidelines, canvas-design, frontend-design, internal-comms |
+| `video` | Video, Motion & Animation | 1,443 | 647 | agent-wrapped, canopy-part-title, changelog-video, cut-the-curve, hyperframes |
+| `3d-games` | 3D, Games & CAD | 1,328 | 573 | blender-addon-development, blender-asset-qa, blender-camera-framing, blender-character-rigging, blender-clothing |
+| `media` | Image, Audio & Music | 626 | 285 | genie-4-live-world, speech, transcribe, 9router, 9router-image |
+| `marketing` | Marketing, SEO & Social | 1,505 | 599 | ad-creative, ads, ai-seo, aso, attribution |
+| `coding` | Coding & Engineering Workflow | 6,044 | 2,507 | chrome-devtools-cli, chrome-extensions, context7-cli, context7-mcp, cookie-debugging |
+| `security` | Security & Pentesting | 813 | 265 | security-audit, define-goal, security-ownership-map, security-threat-model, redteam-plugin-development |
+| `memory` | Memory, Notes & Knowledge | 702 | 311 | context-loader, defuddle, forget, json-canvas, knap |
+| `research` | Research, Scraping & Data | 1,250 | 565 | deep-research, content-research-writer, rca, nature-academic-search, nature-citation |
+| `docs` | Docs, Office & Productivity | 1,085 | 588 | egm-drift-report, egm-review, egm-review-loop, gws-admin-reports, gws-calendar |
+| `cloud` | Cloud, DevOps & Platforms | 2,056 | 905 | cloudflare-app-bootstrap, cloudflare-one, cloudflare-one-migrations, firebase-ai-logic-basics, firebase-analytics |
+| `agents` | AI Agents, LLMs & ML | 3,692 | 1,708 | retail-product-search, retail-virtual-tryon, agents-cli-aqua, approvals, blog-writer |
+| `finance` | Finance & Trading | 468 | 253 | trader-alerts, trader-analyst, trader-broker, trader-budget, trader-entry |
+| `business` | Business, Career & Strategy | 1,381 | 597 | egm, egm-brainstorm, egm-in-chat, discernment-nudge, doc-coauthoring |
+| `misc` | Misc & Utilities | 2,185 | 747 | n8n:protect-endpoints, instance-awareness, suggest-automations, clawhub-calculus-lobster-teacher, clawhub-fenbi |
 <!-- TEAMS:END -->
 
 ## Safety rules
