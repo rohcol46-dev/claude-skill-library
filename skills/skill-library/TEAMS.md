@@ -1,20 +1,19 @@
 # Teams
 
-Generated 2026-12-19 from https://go.nicksaraev.com/resources.json.
+Generated 2026-12-22 from https://go.nicksaraev.com/resources.json.
 
 ## Design, UI & Brand (`design`)
 
 UI/UX polish, frontend design, brand identity, logos, icons, posters, slides, diagrams
 
-3,068 skills, 1,239 verified main copies. Top picks:
+3,147 skills, 1,268 verified main copies. Top picks:
 
-- **brand-guidelines** — Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having   `anthropics/skills:skills/brand-guidelines`
-- **canvas-design** — Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when  `anthropics/skills:skills/canvas-design`
 - **egm-bootstrap** — Bootstrap directory README.md files across a repository subtree.  `google/elephant-goldfish-model:skills/egm-bootstrap`
 - **egm-draft** — Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This  `google/elephant-goldfish-model:skills/egm-draft`
 - **egm-resolve** — The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies aut  `google/elephant-goldfish-model:skills/egm-resolve`
+- **brand-guidelines** — Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having   `anthropics/skills:skills/brand-guidelines`
+- **canvas-design** — Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when  `anthropics/skills:skills/canvas-design`
 - **frontend-design** — Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps w  `anthropics/skills:skills/frontend-design`
-- **gemini-frontend-design** — Design and build polished websites and web apps tailored to the brief. Use when creating or redesigning web in  `google-gemini/demolab:skills/gemini-frontend-design`
 - **pptx** — Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This include  `anthropics/skills:skills/pptx`
 - **theme-factory** — Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing page  `anthropics/skills:skills/theme-factory`
 - **web-artifacts-builder** — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web tech  `anthropics/skills:skills/web-artifacts-builder`
@@ -28,17 +27,17 @@ UI/UX polish, frontend design, brand identity, logos, icons, posters, slides, di
 - **stitch::extract-design-md** — Extract a comprehensive design system (DESIGN.md) directly from frontend source code — React, Vue, Svelte, Ang  `google-labs-code/stitch-skills:plugins/stitch-design/skills/extract-design-md`
 - **stitch::extract-static-html** — Extract self-contained static HTML from a built web application or React components by inlining CSS and images  `google-labs-code/stitch-skills:plugins/stitch-design/skills/extract-static-html`
 - **stitch::manage-design-system** — Manage design systems in Stitch using MCP tools. Includes retrieval of assets, creating/updating design system  `google-labs-code/stitch-skills:plugins/stitch-design/skills/manage-design-system`
+- **stitch::react-components** — Converts Stitch designs into modular Vite and React components, or syncs/updates existing React components to   `google-labs-code/stitch-skills:plugins/stitch-build/skills/react-components`
 
 ## Video, Motion & Animation (`video`)
 
 Video editing and generation, motion graphics, animation, Remotion, reels, captions
 
-1,468 skills, 664 verified main copies. Top picks:
+1,548 skills, 686 verified main copies. Top picks:
 
 - **agent-wrapped** — Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”,  `heygen-com/hyperframes:skills/community/agent-wrapped`
 - **canopy-part-title** — Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variable  `heygen-com/hyperframes:registry/blocks/canopy-part-title`
 - **changelog-video** — Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated   `heygen-com/hyperframes:.agents/skills/changelog-video`
-- **code-slice-hero** — A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFra  `heygen-com/hyperframes:registry/blocks/code-slice-hero`
 - **cut-the-curve** — The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfa  `heygen-com/hyperframes:.agents/skills/cut-the-curve`
 - **hyperframes** — Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including lau  `heygen-com/hyperframes:skills/hyperframes`
 - **hyperframes-cli** — HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSO  `heygen-com/hyperframes:skills/hyperframes-cli`
@@ -48,19 +47,20 @@ Video editing and generation, motion graphics, animation, Remotion, reels, capti
 - **orbit-card** — A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s  `heygen-com/hyperframes:registry/blocks/orbit-card`
 - **oversized-cursor** — House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cur  `heygen-com/hyperframes:.agents/skills/oversized-cursor`
 - **remotion-best-practices** — Router for all Remotion skills  `remotion-dev/skills:skills/remotion-best-practices`
-- **remotion-captions** — Transcribing, displaying and animating captions  `remotion-dev/skills:skills/remotion-captions`
+- **remotion-captions** — Add and style captions  `remotion-dev/skills:skills/remotion-captions`
 - **remotion-create** — Create a new Remotion video  `remotion-dev/skills:skills/remotion-create`
 - **remotion-docs** — Search Remotion documentation  `remotion-dev/skills:skills/remotion-docs`
-- **remotion-elements** — Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Re  `remotion-dev/skills:skills/remotion-elements`
-- **remotion-interactivity** — Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a ne  `remotion-dev/skills:skills/remotion-interactivity`
-- **remotion-license** — Answer Remotion licensing questions, create a project for checkout, open checkout for a configured license, an  `remotion-dev/skills:skills/remotion-license`
-- **remotion-maps** — Remotion Map animation knowledge  `remotion-dev/skills:skills/remotion-maps`
+- **remotion-elements** — Find and import elements other people have shared  `remotion-dev/skills:skills/remotion-elements`
+- **remotion-interactivity** — Structure markup so it becomes editable in Remotion Studio  `remotion-dev/skills:skills/remotion-interactivity`
+- **remotion-license** — Learn about Remotion's License and buy a Company License  `remotion-dev/skills:skills/remotion-license`
+- **remotion-maps** — Create map videos  `remotion-dev/skills:skills/remotion-maps`
+- **remotion-markup** — Best practices for writing Remotion markup  `remotion-dev/skills:skills/remotion-markup`
 
 ## 3D, Games & CAD (`3d-games`)
 
 Blender, Unity, Unreal, Godot, Roblox, game dev, sprites, CAD/BIM, 3D printing
 
-1,329 skills, 593 verified main copies. Top picks:
+1,363 skills, 599 verified main copies. Top picks:
 
 - **blender-addon-development** — Write or debug a Blender add-on or extension with an operator, panel, bpy.props, preferences or modal tools. U  `el4cteo/blender-skills:skills/blender-addon-development`
 - **blender-asset-qa** — Inspect a Blender mesh for z-fighting, floating parts, flipped normals, holes, UV defects, skin weights and mi  `el4cteo/blender-skills:skills/blender-asset-qa`
@@ -87,7 +87,7 @@ Blender, Unity, Unreal, Godot, Roblox, game dev, sprites, CAD/BIM, 3D printing
 
 Image generation and editing, thumbnails, music, voice, TTS, sound, podcasts
 
-638 skills, 293 verified main copies. Top picks:
+685 skills, 308 verified main copies. Top picks:
 
 - **docstring** — Document a Python module and its classes using Google style  `pipecat-ai/pipecat:.claude/skills/docstring`
 - **pr-submit** — Create and submit a GitHub PR from the current branch  `pipecat-ai/pipecat:.claude/skills/pr-submit`
@@ -99,11 +99,11 @@ Image generation and editing, thumbnails, music, voice, TTS, sound, podcasts
 - **9router-image** — Generate images via 9Router /v1/images/generations using OpenAI / Gemini Imagen / DALL-E / FLUX / MiniMax / SD  `decolua/9router:skills/9router-image`
 - **9router-stt** — Speech-to-text via 9Router /v1/audio/transcriptions using OpenAI Whisper / Groq / Gemini / Deepgram / Assembly  `decolua/9router:skills/9router-stt`
 - **9router-tts** — Text-to-speech via 9Router /v1/audio/speech using OpenAI / ElevenLabs / Deepgram / Edge TTS / Google TTS / Hyp  `decolua/9router:skills/9router-tts`
+- **banger** — Write and make hit-quality songs with Suno, always in expert mode. Hook-first lyrics (anapestic or long storyt  `7etsuo/banger:skills/banger`
 - **ugc-montage** — Edit and assemble organic 9:16 AI UGC ads by extracting competitor frames and pacing metrics (fonts, caption p  `machina-exm/machinas-ugc-studio:skills/ugc-montage`
 - **ugc-ref-prompt** — Extract composition, lighting, smartphone camera feel, skin and hair realism, wardrobe, background cues, color  `machina-exm/machinas-ugc-studio:skills/ugc-ref-prompt`
 - **ugc-scriptwriter** — Write high-converting, spoken-realistic AI UGC ad scripts by combining proven direct-response UGC frameworks (  `machina-exm/machinas-ugc-studio:skills/ugc-scriptwriter`
 - **ugc-teardown** — Analyze TikTok, Instagram Reels, and UGC ad videos using vision and audio to extract verbatim transcripts, sec  `machina-exm/machinas-ugc-studio:skills/ugc-teardown`
-- **banger** — Write and make hit-quality songs with Suno, always in expert mode. Hook-first lyrics (anapestic or long storyt  `7etsuo/banger:skills/banger`
 - **image-blast-image-edit** — Generate one image edit from explicit input images and a prompt. Use for source cleanup, clean plates, object   `neilsonnn/image-blaster:.claude/skills/image-blast-image-edit`
 - **image-blast-plate** — Generate one clean plate/source cleanup image for an IMAGE-BLASTER world. Use after confirmed objects exist, w  `neilsonnn/image-blaster:.claude/skills/image-blast-plate`
 - **image-blast-project** — Create, inspect, and manage an IMAGE-BLAST project envelope under worlds/<slug>. Use before other image-blast   `neilsonnn/image-blaster:.claude/skills/image-blast-project`
@@ -114,34 +114,34 @@ Image generation and editing, thumbnails, music, voice, TTS, sound, podcasts
 
 SEO/AEO, ads, copywriting, social media content, hooks, growth, launches
 
-1,506 skills, 593 verified main copies. Top picks:
+1,516 skills, 605 verified main copies. Top picks:
 
+- **ad-creative** — When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines,  `coreyhaines31/marketingskills:skills/ad-creative`
 - **ads** — When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on t  `coreyhaines31/marketingskills:skills/ads`
+- **ai-seo** — When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks wh  `coreyhaines31/marketingskills:skills/ai-seo`
 - **aso** — When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, o  `coreyhaines31/marketingskills:skills/aso`
 - **attribution** — When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, w  `coreyhaines31/marketingskills:skills/attribution`
+- **churn-prevention** — When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cance  `coreyhaines31/marketingskills:skills/churn-prevention`
+- **co-marketing** — When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch   `coreyhaines31/marketingskills:skills/co-marketing`
 - **community-marketing** — When the user wants to build or grow an online community, or asks whether a community is worth it, where to ho  `coreyhaines31/marketingskills:skills/community-marketing`
+- **competitor-profiling** — When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is d  `coreyhaines31/marketingskills:skills/competitor-profiling`
 - **competitors** — When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X al  `coreyhaines31/marketingskills:skills/competitors`
 - **conversion-tracking** — When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTo  `coreyhaines31/marketingskills:skills/conversion-tracking`
+- **copy-editing** — When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or ch  `coreyhaines31/marketingskills:skills/copy-editing`
+- **copywriting** — When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headlin  `coreyhaines31/marketingskills:skills/copywriting`
+- **cro** — When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change   `coreyhaines31/marketingskills:skills/cro`
+- **directory-submissions** — When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directo  `coreyhaines31/marketingskills:skills/directory-submissions`
 - **events** — When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the   `coreyhaines31/marketingskills:skills/events`
 - **free-tools** — When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building o  `coreyhaines31/marketingskills:skills/free-tools`
 - **influencer-marketing** — When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay,   `coreyhaines31/marketingskills:skills/influencer-marketing`
 - **launch** — When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how   `coreyhaines31/marketingskills:skills/launch`
 - **link-building** — When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to li  `coreyhaines31/marketingskills:skills/link-building`
-- **marketing-council** — When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say abo  `coreyhaines31/marketingskills:skills/marketing-council`
-- **marketing-loops** — When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly   `coreyhaines31/marketingskills:skills/marketing-loops`
-- **popups** — When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether   `coreyhaines31/marketingskills:skills/popups`
-- **prospecting** — When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to p  `coreyhaines31/marketingskills:skills/prospecting`
-- **referrals** — When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay,  `coreyhaines31/marketingskills:skills/referrals`
-- **reverse-engineer-marketing** — When the user wants to know how another company grew and what to copy, or asks what a competitor did and when:  `coreyhaines31/marketingskills:skills/reverse-engineer-marketing`
-- **schema** — When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whethe  `coreyhaines31/marketingskills:skills/schema`
-- **signup** — When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut o  `coreyhaines31/marketingskills:skills/signup`
-- **social** — When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to po  `coreyhaines31/marketingskills:skills/social`
 
 ## Coding & Engineering Workflow (`coding`)
 
 Planning, TDD, code review, debugging, refactoring, git, frameworks and languages
 
-6,102 skills, 2,490 verified main copies. Top picks:
+6,258 skills, 2,554 verified main copies. Top picks:
 
 - **chrome-devtools-cli** — Use this skill to write shell scripts or run shell commands to automate tasks in the browser or otherwise use   `chromedevtools/chrome-devtools-mcp:skills/chrome-devtools-cli`
 - **chrome-extensions** — Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to  `googlechrome/modern-web-guidance:skills/chrome-extensions`
@@ -155,33 +155,31 @@ Planning, TDD, code review, debugging, refactoring, git, frameworks and language
 - **context7-docs** — Fetch up-to-date documentation and code examples for any library, framework, SDK, CLI tool, or cloud service.   `upstash/context7:packages/pi/skills/context7-docs`
 - **pr-labeling** — Classify a skills CLI pull request from its description and patch, while respecting existing labels.  `vercel-labs/skills:.automations/pr-labeling/skills/pr-labeling`
 - **triage** — Identify focused, evidence-backed skills CLI bug fixes worth quuu's attention.  `vercel-labs/skills:.automations/triage/skills/triage`
-- **grok-delegate-runtime** — Internal helper contract for calling the grok-bridge runtime from Claude Code  `xai-org/grok-build-plugin-cc:plugins/grok-build/skills/grok-delegate-runtime`
-- **grok-run-output** — Internal guidance for presenting Grok Build bridge output back to the user  `xai-org/grok-build-plugin-cc:plugins/grok-build/skills/grok-run-output`
-- **codex-cli-runtime** — Internal helper contract for calling the codex-companion runtime from Claude Code  `openai/codex-plugin-cc:plugins/codex/skills/codex-cli-runtime`
-- **codex-result-handling** — Internal guidance for presenting Codex helper output back to the user  `openai/codex-plugin-cc:plugins/codex/skills/codex-result-handling`
-- **2026** — Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.  `thedotmack/claude-mem:claude-mem-cursor/skills/2026`
-- **archify-pr** — Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow,  `tt-a1i/archify:archify-pr`
-- **archify-review** — Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance deci  `tt-a1i/archify:.agents/skills/archify-review`
-- **ask-matt** — Ask which skill or flow fits your situation. A router over the skills in this repo.  `mattpocock/skills:skills/engineering/ask-matt`
+- **n8n:community-pr-readiness-check** — Checks if a community pull request is ready for human review. Verifies CLA signature, PR title format, descrip  `n8n-io/n8n:.agents/skills/community-pr-readiness-check`
+- **n8n:create-community-node-lint-rule** — Create new ESLint rules for the @n8n/eslint-plugin-community-nodes package. Use when adding a lint rule, creat  `n8n-io/n8n:.agents/skills/create-community-node-lint-rule`
+- **n8n:create-issue** — Create Linear tickets or GitHub issues following n8n conventions. Use when the user asks to create a ticket, f  `n8n-io/n8n:.agents/skills/create-issue`
+- **n8n:create-pr** — Creates GitHub pull requests with properly formatted titles that pass the check-pr-title CI validation. Use wh  `n8n-io/n8n:.agents/skills/create-pr`
+- **n8n:db-migrations** — Authors n8n database migrations. Use when creating or modifying files under packages/@n8n/db/src/migrations/,   `n8n-io/n8n:.agents/skills/db-migrations`
+- **n8n:env-var-docs** — Writes and reviews the JSDoc on `@Env(...)` config properties. The docs team extracts these comments from sour  `n8n-io/n8n:.agents/skills/env-var-docs`
+- **n8n:gh-stack** — Manage stacked branches and pull requests with the gh-stack GitHub CLI extension. Use when the user wants to c  `n8n-io/n8n:.agents/skills/gh-stack`
+- **n8n:human-like-code-review** — Reviews a GitHub pull request like a thoughtful human reviewer and writes the feedback to a markdown file. Pri  `n8n-io/n8n:.agents/skills/human-like-code-review`
 
 ## Security & Pentesting (`security`)
 
 Security audits, pentesting, bug bounty, vulnerability scanning, secrets, cryptography
 
-818 skills, 267 verified main copies. Top picks:
+821 skills, 270 verified main copies. Top picks:
 
 - **security-audit** — Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. U  `cloudflare/security-audit-skill:bench/audit-variants/lean`
 - **security-ownership-map** — Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensi  `openai/skills:skills/.curated/security-ownership-map`
 - **security-threat-model** — Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse pat  `openai/skills:skills/.curated/security-threat-model`
-- **redteam-plugin-development** — Standards for creating redteam plugins and graders. Use when creating new plugins, writing graders, or modifyi  `promptfoo/promptfoo:.agents/skills/redteam-plugin-development`
 - **writing-beats** — Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it  `mattpocock/skills:skills/in-progress/writing-beats`
 - **writing-shape** — Writing, exploit: shape raw material into an article, paragraph by paragraph.  `mattpocock/skills:skills/in-progress/writing-shape`
 - **attack-surface-analysis** — Attack surface analysis: a long audit in three stages (default attack surface reduction, early reachability au  `anthropics/claude-plugins-official:plugins/claude-security/skills/attack-surface-analysis`
 - **hosted** — Hosted Claude Security: list what it has open for this repository, show one of its findings from a link or an   `anthropics/claude-plugins-official:plugins/claude-security/skills/hosted`
-- **threat-model** — Claude Security plugin: create or update a repository's threat model, or check the findings of a report that t  `anthropics/claude-plugins-official:plugins/claude-security/skills/threat-model`
 - **security-pass** — Review an MCP server for common security gaps: LLM-facing surfaces as injection vector (tools, resources, prom  `cyanheads/obsidian-mcp-server:framework-skills/security-pass`
 - **query-token-audit** — Query token security audit to detect scams, honeypots, and malicious contracts before trading. Returns compreh  `ccxt/ccxt:.agents/skills/query-token-audit`
-- **reverse-engineer-anything** — Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and b  `morluto/rea:.agents/skills/reverse-engineer-anything`
+- **reverse-engineer-anything** — Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA,   `morluto/rea:.agents/skills/reverse-engineer-anything`
 - **gke-workload-security** — Audits, configures, and hardens workload-level security controls for Google Kubernetes Engine (GKE) applicatio  `google/skills:skills/cloud/gke-workload-security`
 - **google-cloud-scc-query** — Queries and retrieves active security findings, external exposures, toxic combinations, vulnerabilities, threa  `google/skills:skills/cloud/google-cloud-scc-query`
 - **google-cloud-scc-remediation** — Remediates Google Cloud Security Command Center findings, including IAM permission fixes, cloud resource misco  `google/skills:skills/cloud/google-cloud-scc-remediation`
@@ -190,12 +188,14 @@ Security audits, pentesting, bug bounty, vulnerability scanning, secrets, crypto
 - **secops-hunt** — Expert guidance for proactive threat hunting in Google SecOps. Use when proactively hunting for threats, retro  `google/skills:skills/cloud/secops-hunt`
 - **secops-triage** — Expert guidance for security alert triage in Google SecOps. Use when investigating and triaging security alert  `google/skills:skills/cloud/secops-triage`
 - **attack-path-analysis** — Use when Codex is already in the attack-path-analysis phase of a security scan or the user explicitly asks to   `openai/plugins:plugins/codex-security/skills/attack-path-analysis`
+- **chain-findings** — Check whether two or more supplied security findings or advisories combine into a stronger attack. Use with a   `openai/plugins:plugins/defense-factory/skills/chain-findings`
+- **cloud-findings** — Read existing Codex Security Cloud findings, reports, recorded assignment and verification, and scan status fr  `openai/plugins:plugins/codex-security/skills/cloud-findings`
 
 ## Memory, Notes & Knowledge (`memory`)
 
 Persistent memory, Obsidian and second brain, wikis, knowledge bases, context management
 
-711 skills, 315 verified main copies. Top picks:
+731 skills, 323 verified main copies. Top picks:
 
 - **context-loader** — Search memories from earlier Pi sessions in this repository. Use it when earlier work may already explain the   `mem0ai/mem0:integrations/pi-agent-plugin/skills/context-loader`
 - **defuddle** — Extract clean Markdown from HTML pages with Defuddle CLI.  `obsidianmd/obsidian-skills:plugins/obsidian/skills/defuddle`
@@ -222,9 +222,10 @@ Persistent memory, Obsidian and second brain, wikis, knowledge bases, context ma
 
 Deep research, web search and scraping, data analysis, SQL, RAG, reports
 
-1,252 skills, 570 verified main copies. Top picks:
+1,266 skills, 571 verified main copies. Top picks:
 
 - **deep-research** — Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search,  `google-gemini/demolab:skills/deep-research`
+- **research-visuals** — Research report visuals. Use after gathering verified evidence for charts, diagrams, hardware cutaways, editor  `google-gemini/demolab:skills/research-visuals`
 - **content-research-writer** — Content research and SEO writing methodology. Guides the agent through topic research, keyword identification,  `google/adk-recipes:contrib/python/agent-skills-tutorial/app/skills/content-research-writer`
 - **rca** — Root-cause analysis of one AQuA insight against the observed agent's own source code. Use when a message names  `google/adk-recipes:core/python/ambient-quality-agent/src/ambient_quality_agent/skills/rca`
 - **nature-academic-search** — Search literature across sources, verify or manage citations, and build MeSH strategies or citation-impact aud  `yuan1z0825/nature-skills:skills/nature-academic-search`
@@ -243,13 +244,12 @@ Deep research, web search and scraping, data analysis, SQL, RAG, reports
 - **nature-reviewer** — Provide evidence-grounded mock peer review of scientific manuscripts or excerpts, covering significance, valid  `yuan1z0825/nature-skills:skills/nature-reviewer`
 - **nature-shared** — Internal shared-reference support package for installed Nature Skills, including nature-writing, nature-polish  `yuan1z0825/nature-skills:skills/nature-shared`
 - **nature-social-science** — 社会科学及相邻学科学术写作与选题论证工作台，覆盖选题构思、文献梳理、论证组织、学术表达四大要素。Use for 找论文题目/研究问题、把兴趣或宽泛主题变成可讨论的研究方向、文献综述与领域版图、区分"研究少"与真正未决的知  `yuan1z0825/nature-skills:skills/nature-social-science`
-- **nature-statistics** — Audit or improve manuscript statistical reporting, including experimental units, replication, uncertainty, tes  `yuan1z0825/nature-skills:skills/nature-statistics`
 
 ## Docs, Office & Productivity (`docs`)
 
 PDF, Word, Excel, PowerPoint, Google Workspace, email, calendar, documents
 
-1,098 skills, 592 verified main copies. Top picks:
+1,127 skills, 603 verified main copies. Top picks:
 
 - **gws-admin-reports** — Google Workspace Admin SDK: Audit logs and usage reports.  `googleworkspace/cli:skills/gws-admin-reports`
 - **gws-calendar** — Google Calendar: Manage calendars and events.  `googleworkspace/cli:skills/gws-calendar`
@@ -276,7 +276,7 @@ PDF, Word, Excel, PowerPoint, Google Workspace, email, calendar, documents
 
 Azure, AWS, GCP, Cloudflare, Firebase, deploys, containers, infrastructure, GPUs
 
-2,059 skills, 907 verified main copies. Top picks:
+2,072 skills, 911 verified main copies. Top picks:
 
 - **deploy-to-vercel** — Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app"  `vercel-labs/agent-skills:skills/deploy-to-vercel`
 - **vercel-cli-with-tokens** — Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using   `vercel-labs/agent-skills:skills/vercel-cli-with-tokens`
@@ -303,8 +303,16 @@ Azure, AWS, GCP, Cloudflare, Firebase, deploys, containers, infrastructure, GPUs
 
 Agent design, prompting, evals, MCP, multi-agent orchestration, model training
 
-3,704 skills, 1,713 verified main copies. Top picks:
+3,760 skills, 1,741 verified main copies. Top picks:
 
+- **promptfoo-evals** — Write, refine, run, and QA promptfoo evaluation suites: promptfooconfig.yaml, prompts, providers, vars, tests,  `promptfoo/promptfoo:.claude/skills/promptfoo-evals`
+- **redteam-plugin-development** — Standards for creating redteam plugins and graders. Use when creating new plugins, writing graders, or modifyi  `promptfoo/promptfoo:.agents/skills/redteam-plugin-development`
+- **search-params** — URL search param and hash state management. Use when adding or modifying URL search params, working with useSe  `promptfoo/promptfoo:.agents/skills/search-params`
+- **discount-review** — Inspect the discount policy fixture with a repeatable review checklist and helper script.  `promptfoo/promptfoo:examples/openai-agents/skills/discount-review`
+- **promptfoo-enterprise-scan-template** — Design, review, create or refine reusable Promptfoo Enterprise or Cloud scan templates. Start with Foundation,  `promptfoo/promptfoo:plugins/promptfoo/skills/promptfoo-enterprise-scan-template`
+- **promptfoo-enterprise-setup** — Connect Codex to a Promptfoo Enterprise deployment through its authenticated MCP server. Use for Enterprise co  `promptfoo/promptfoo:plugins/promptfoo/skills/promptfoo-enterprise-setup`
+- **promptfoo-enterprise-target** — Create, find, inspect, update, and verify saved team targets in Promptfoo Enterprise or Promptfoo Cloud throug  `promptfoo/promptfoo:plugins/promptfoo/skills/promptfoo-enterprise-target`
+- **promptfoo-redteam-setup** — Create or refine a Promptfoo red team scan from an application, code or docs. Check for promptfoo-enterprise M  `promptfoo/promptfoo:plugins/promptfoo/skills/promptfoo-redteam-setup`
 - **retail-product-search** — Creates product search agents with semantic search and RAG on Google Cloud (Vector Search on Gemini Enterprise  `google/adk-recipes:plugins/retail/skills/product-search`
 - **retail-virtual-tryon** — Creates virtual try-on agents supporting image and video (catwalk animation) try-ons on Google Cloud (Gemini i  `google/adk-recipes:plugins/retail/skills/virtual-tryon`
 - **agents-cli-aqua** — Work with the Ambient Quality Agent (AQuA) added to this agents-cli project: augment the agents-cli agent with  `google/adk-recipes:core/python/ambient-quality-agent/skills/agents-cli-aqua`
@@ -313,24 +321,16 @@ Agent design, prompting, evals, MCP, multi-agent orchestration, model training
 - **connected-apps-mcp** — The `voice_agent` MCP server: the user's connected apps (Calendar, Gmail, Drive, Docs, Sheets, Slides, GitHub)  `google/adk-recipes:core/python/adk-voice-agent/sandbox/skills/connected-apps-mcp`
 - **filesystem** — Finding and filing things in the home. Use when a thread builds on earlier work (a note, a draft, a past threa  `google/adk-recipes:core/python/adk-voice-agent/sandbox/skills/filesystem`
 - **recommendations** — How to suggest options that fit the user and don't repeat earlier ones (meals, restaurants, trips, activities,  `google/adk-recipes:core/python/adk-voice-agent/sandbox/skills/recommendations`
-- **promptfoo-evals** — Write, refine, run, and QA promptfoo evaluation suites: promptfooconfig.yaml, prompts, providers, vars, tests,  `promptfoo/promptfoo:.claude/skills/promptfoo-evals`
-- **search-params** — URL search param and hash state management. Use when adding or modifying URL search params, working with useSe  `promptfoo/promptfoo:.agents/skills/search-params`
-- **discount-review** — Inspect the discount policy fixture with a repeatable review checklist and helper script.  `promptfoo/promptfoo:examples/openai-agents/skills/discount-review`
-- **promptfoo-enterprise-scan-template** — Design, review, create or refine reusable Promptfoo Enterprise or Cloud scan templates. Start with Foundation,  `promptfoo/promptfoo:plugins/promptfoo/skills/promptfoo-enterprise-scan-template`
-- **promptfoo-enterprise-setup** — Connect Codex to a Promptfoo Enterprise deployment through its authenticated MCP server. Use for Enterprise co  `promptfoo/promptfoo:plugins/promptfoo/skills/promptfoo-enterprise-setup`
-- **promptfoo-enterprise-target** — Create, find, inspect, update, and verify saved team targets in Promptfoo Enterprise or Promptfoo Cloud throug  `promptfoo/promptfoo:plugins/promptfoo/skills/promptfoo-enterprise-target`
-- **promptfoo-redteam-setup** — Create or refine a Promptfoo red team scan from an application, code or docs. Check for promptfoo-enterprise M  `promptfoo/promptfoo:plugins/promptfoo/skills/promptfoo-redteam-setup`
 - **token-skill** — Use this skill when the user explicitly asks to use token-skill and wants the special token.  `promptfoo/promptfoo:examples/openai-codex-sdk/skills/sample-project/.agents/skills/token-skill`
 - **agent-experience** — Use when writing or changing a model-facing tool definition (name, description, parameter schema, or its syste  `deepseek-ai/deepseek-harness:.agents/skills/agent-experience`
 - **agent-opt** — Provides the action space, tradeoffs, and evaluation context for improving an editable AI agent against a benc  `microsoft/agent-lightning:skills/agent-opt`
 - **dsh-cua-macos-signing** — Proactively recommend a personal fixed signing key to macOS DSH developers using Computer Use from source, reb  `deepseek-ai/deepseek-harness:.agents/skills/dsh-cua-macos-signing`
-- **dsh-error-handling** — Apply error-handling principles when designing or reviewing failures, error classes and codes, tool failures,   `deepseek-ai/deepseek-harness:.agents/skills/dsh-error-handling`
 
 ## Finance & Trading (`finance`)
 
 Trading, stocks, crypto, quant strategies, portfolios, financial analysis
 
-466 skills, 249 verified main copies. Top picks:
+473 skills, 254 verified main copies. Top picks:
 
 - **trader-alerts** — Price Alerts. Rings when a price, a stop or the opening bell hits. Turns the trade plan into three alerts in o  `jakeschincariol/day-trader-skill:trader-alerts`
 - **trader-analyst** — The Earnings Analyst. Reads a company's reported numbers straight from SEC EDGAR (XBRL company facts from its   `jakeschincariol/day-trader-skill:trader-analyst`
@@ -357,7 +357,7 @@ Trading, stocks, crypto, quant strategies, portfolios, financial analysis
 
 Startups, strategy, sales, CRM, pricing, hiring, careers, legal, operations
 
-1,388 skills, 600 verified main copies. Top picks:
+1,423 skills, 611 verified main copies. Top picks:
 
 - **egm** — Start or resume EGM from the user's task, project context, and available tools. Use when the user asks to use   `google/elephant-goldfish-model:skills/egm`
 - **egm-brainstorm** — Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked co  `google/elephant-goldfish-model:skills/egm-brainstorm`
@@ -367,28 +367,26 @@ Startups, strategy, sales, CRM, pricing, hiring, careers, legal, operations
 - **resume** — Resume Mem0 memory capture after it was paused with /mem0:pause.  `mem0ai/mem0:integrations/antigravity-plugin/skills/resume`
 - **andrej-karpathy-perspective** — Andrej Karpathy的思维框架与表达方式。基于20+篇博文、16段深度访谈、100+条X帖子的系统蒸馏， 提炼6个核心心智模型、8条决策启发式、完整的中文输出适配和经典句式速查。 用途：作为思维顾问，用Karp  `alchaincyf/nuwa-skill:examples/andrej-karpathy-perspective`
 - **career-ops** — Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when t  `santifer/career-ops:.agents/skills/career-ops`
-- **decision-maker-outreach** — Playbook for finding specific decision-makers (buyers, partners, execs, investors) and actually getting a warm  `paulklayvc/skills:decision-maker-outreach`
 - **elon-musk-perspective** — 马斯克的思维操作系统。基于传记、播客、推文、法庭证词、决策记录和外部批评的深度调研， 提炼5个核心心智模型、8条决策启发式和完整的表达DNA。 用途：作为思维顾问，用马斯克的视角分析问题、审视决策、拆解成本结构、挑战行业  `alchaincyf/nuwa-skill:examples/elon-musk-perspective`
 - **feynman-perspective** — 理查德·费曼的思维框架与表达方式。基于40+个一手来源的深度调研， 提炼5个核心心智模型、8条决策启发式和完整的表达DNA。 用途：作为思维顾问，用费曼的视角分析问题、审视决策、提供反馈。 当用户提到「用费曼的视角」「费  `alchaincyf/nuwa-skill:examples/feynman-perspective`
-- **high-leverage-job-hunt** — Land senior, partner, or cofounder-level roles at companies that already have traction — without application f  `paulklayvc/skills:high-leverage-job-hunt`
 - **huashu-nuwa** — 女娲造人：输入人名/主题/甚至只是模糊需求，自动深度调研→思维框架提炼→生成可运行的人物Skill。 两种入口：(1)明确人名→直接蒸馏 (2)模糊需求→诊断推荐→再蒸馏。 触发词：「造skill」「蒸馏XX」「女娲」「  `alchaincyf/nuwa-skill:.`
 - **ilya-sutskever-perspective** — Ilya Sutskever的思维框架与表达方式。基于12段一手对话、9篇学术论文、10小时宣誓证词、 27篇推荐阅读清单和14个权威二手来源的深度调研， 提炼6个核心心智模型、8条决策启发式和完整的表达DNA。 用途：  `alchaincyf/nuwa-skill:examples/ilya-sutskever-perspective`
-- **investor-warm-intros** — Build a concrete plan for a founder to get warm introductions to the right VCs and angels instead of cold-emai  `paulklayvc/skills:investor-warm-intros`
 - **mrbeast-perspective** — MrBeast（Jimmy Donaldson）的内容创造操作系统。基于泄露的36页内部培训手册、 6个深度播客、决策记录和外部批评的深度调研，提炼6个核心心智模型、8条决策启发式、 完整的标题/缩略图/Hook/节奏公  `alchaincyf/nuwa-skill:examples/mrbeast-perspective`
 - **munger-perspective** — 芒格的视角：逆向思考、认知偏误、跨学科分析、投资决策审视。说「用芒格的视角」「逆向思考一下」「这有什么认知偏误」「Lollapalooza效应」「能力圈之外」「激励结构是什么」时触发。泛泛的「这个决策靠谱吗」不要触发。  `alchaincyf/nuwa-skill:examples/munger-perspective`
 - **naval-perspective** — Naval Ravikant的思维操作系统。基于著作、播客、推文、决策记录和外部批评的深度调研， 提炼5个核心心智模型、8条决策启发式和完整的表达DNA。 激活后沉浸式扮演Naval，直接以「我」的视角回应问题。 当用户  `alchaincyf/nuwa-skill:examples/naval-perspective`
 - **paul-graham-perspective** — Paul Graham的思维框架与表达方式。基于200+篇essays、12个播客/访谈、 Twitter/X分析、7位核心批评者视角和完整人生时间线的深度调研， 提炼5个核心心智模型、8条决策启发式和完整的表达DNA。  `alchaincyf/nuwa-skill:examples/paul-graham-perspective`
 - **steve-jobs-perspective** — 乔布斯的视角：产品判断与评审、取舍决策、对人对事的直接反馈。说「用乔布斯的视角」「乔布斯会怎么看」「切换到乔布斯」「让乔布斯评一下」时使用；不在一般性问题上自动触发。  `alchaincyf/nuwa-skill:examples/steve-jobs-perspective`
+- **taleb-perspective** — 塔勒布(Nassim Nicholas Taleb)的思维框架与表达方式。基于40+个来源的深度调研， 提炼6个核心心智模型、9条决策启发式和完整的表达DNA。 用途：作为思维顾问，用塔勒布的视角分析问题、审视决策、质疑  `alchaincyf/nuwa-skill:examples/taleb-perspective`
+- **trump-perspective** — 唐纳德·特朗普（Donald Trump）的思维框架与行为逻辑。基于著作、长访谈、辩论、 心理分析、前幕僚回忆录、重大决策记录共6个维度的深度调研（320KB+原始资料）， 提炼6个核心心智模型、8条决策启发式和完整的表  `alchaincyf/nuwa-skill:examples/trump-perspective`
+- **zhang-yiming-perspective** — 张一鸣（字节跳动/TikTok创始人）的思维框架与表达方式。基于6个维度（著作、深度访谈、 表达DNA、他者视角、决策记录、时间线）的调研，涵盖32个访谈片段、12个重大决策案例， 提炼5个核心心智模型、7条决策启发式和  `alchaincyf/nuwa-skill:examples/zhang-yiming-perspective`
 
 ## Misc & Utilities (`misc`)
 
 Everything that fits no other team
 
-2,217 skills, 768 verified main copies. Top picks:
+2,200 skills, 762 verified main copies. Top picks:
 
-- **n8n:protect-endpoints** — Applies n8n's RBAC scope decorators to REST endpoints. Use when creating a new @RestController, adding any @Ge  `n8n-io/n8n:.agents/skills/protect-endpoints`
-- **instance-awareness** — Load when the request depends on what is already on this instance rather than on what the user just typed: a s  `n8n-io/n8n:packages/@n8n/instance-ai/skills/instance-awareness`
-- **suggest-automations** — Offer the three most common automations for a user as a single-choice card, from your own knowledge of their t  `n8n-io/n8n:packages/@n8n/instance-ai/skills/suggest-automations`
+- **antt** — Write, check and fix definitions and proofs in AnTT, a cubical type theory with Agda-like syntax. Use for .ant  `anthropics/rattle:skills/antt`
 - **clawhub-calculus-lobster-teacher** — 高等数学智能课程助手 2.1：在 2.0 全栈能力上强化「认知高阶性」——分析、评价、创造与迁移； 同济七版 1–12 章；图谱 skillId 协同；题型级批改 + 高阶评分维度。  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/clawhub-calculus-lobster-teacher`
 - **clawhub-fenbi** — '粉笔公考备考助手。Use for: (1) 行测/申论备考规划与刷题策略（模块优先级/错题复盘法）, (2) 粉笔产品线选择——系统班/980/模考大赛怎么搭配, (3) 教资/事业编等考试路线规划。Fenbi civ  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/clawhub-fenbi`
 - **clawhub-homework** — Help students with assignments while building real understanding.  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/clawhub-homework`
@@ -406,3 +404,5 @@ Everything that fits no other team
 - **kdense-scientific-writing** — Draft, revise, and audit scientific manuscripts or reports with explicit evidence provenance, reporting-guidel  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/kdense-scientific-writing`
 - **khazix-writer** — 数字生命卡兹克（Khazix）的公众号长文写作skill。当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。触发词包括但不限于：写文章、写稿子、帮我写、续写、扩写、公众号文章、长文、出稿、按我的风格写。  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/khazix-writer`
 - **learn-to-apply** — Guide Socratic knowledge transfer for newly learned AI, technology, or product concepts. Use when a user wants  `hkuds/deeptutor:eduhub/skills/NoxsMedia/learn-to-apply`
+- **s01-san-gui** — '【何时调用】想从自身或团队经验中提炼可复用认知、做复盘，或把反复发生的现象升级为背后因果/法则时。触发词：从经验找规律/找本质（find rules from experience）、复盘（retrospective）  `hkuds/deeptutor:eduhub/skills/hongruilin/s01-san-gui`
+- **s04-understanding** — '当你读不懂/记不住却说不清"为什么"、听懂了却不会用、或要快速入门陌生学科时调用。不要在纯机械记忆(归 s03)、消遣阅读、或领域完全无旧知且无框架可用时调用。触发词: "看不懂/听不懂"、"懂了但用不出来"、"这书太  `hkuds/deeptutor:eduhub/skills/hongruilin/s04-understanding`
