@@ -1,12 +1,12 @@
 # Teams
 
-Generated 2026-12-27 from https://go.nicksaraev.com/resources.json.
+Generated 2026-12-28 from https://go.nicksaraev.com/resources.json.
 
 ## Design, UI & Brand (`design`)
 
 UI/UX polish, frontend design, brand identity, logos, icons, posters, slides, diagrams
 
-3,313 skills, 1,379 verified main copies. Top picks:
+3,323 skills, 1,374 verified main copies. Top picks:
 
 - **a11y-debugging** — Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines. Use when  `chromedevtools/chrome-devtools-mcp:skills/a11y-debugging`
 - **brand-guidelines** — Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having   `anthropics/skills:skills/brand-guidelines`
@@ -33,7 +33,7 @@ UI/UX polish, frontend design, brand identity, logos, icons, posters, slides, di
 
 Video editing and generation, motion graphics, animation, Remotion, reels, captions
 
-1,812 skills, 771 verified main copies. Top picks:
+1,821 skills, 778 verified main copies. Top picks:
 
 - **agent-wrapped** — Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”,  `heygen-com/hyperframes:skills/community/agent-wrapped`
 - **canopy-part-title** — Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variable  `heygen-com/hyperframes:registry/blocks/canopy-part-title`
@@ -60,7 +60,7 @@ Video editing and generation, motion graphics, animation, Remotion, reels, capti
 
 Blender, Unity, Unreal, Godot, Roblox, game dev, sprites, CAD/BIM, 3D printing
 
-1,519 skills, 666 verified main copies. Top picks:
+1,527 skills, 684 verified main copies. Top picks:
 
 - **using-unity** — Index of Unity's full library of skills and guides, with every skill's description and file. Make sure to use   `unity-technologies/unity-agent-plugin:skills/using-unity`
 - **blender-addon-development** — Write or debug a Blender add-on or extension with an operator, panel, bpy.props, preferences or modal tools. U  `el4cteo/blender-skills:skills/blender-addon-development`
@@ -87,7 +87,7 @@ Blender, Unity, Unreal, Godot, Roblox, game dev, sprites, CAD/BIM, 3D printing
 
 Image generation and editing, thumbnails, music, voice, TTS, sound, podcasts
 
-751 skills, 334 verified main copies. Top picks:
+757 skills, 337 verified main copies. Top picks:
 
 - **9router** — Entry point for 9Router — local/remote AI gateway with OpenAI-compatible REST for chat, image, TTS, embeddings  `decolua/9router:skills/9router`
 - **9router-image** — Generate images via 9Router /v1/images/generations using OpenAI / Gemini Imagen / DALL-E / FLUX / MiniMax / SD  `decolua/9router:skills/9router-image`
@@ -114,7 +114,7 @@ Image generation and editing, thumbnails, music, voice, TTS, sound, podcasts
 
 SEO/AEO, ads, copywriting, social media content, hooks, growth, launches
 
-1,580 skills, 641 verified main copies. Top picks:
+1,587 skills, 643 verified main copies. Top picks:
 
 - **ads** — When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on t  `coreyhaines31/marketingskills:skills/ads`
 - **ai-visibility-audit** — Audit how a brand shows up in AI answers about its market and deliver a short report on the few changes most l  `every-app/open-seo:.agents/skills/ai-visibility-audit`
@@ -141,7 +141,7 @@ SEO/AEO, ads, copywriting, social media content, hooks, growth, launches
 
 Planning, TDD, code review, debugging, refactoring, git, frameworks and languages
 
-6,579 skills, 2,760 verified main copies. Top picks:
+6,593 skills, 2,764 verified main copies. Top picks:
 
 - **chrome-extensions** — Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to  `googlechrome/modern-web-guidance:skills/chrome-extensions`
 - **context7-cli** — Use the ctx7 CLI to fetch library documentation and configure Context7 MCP. Activate when the user mentions "c  `upstash/context7:skills/context7-cli`
@@ -168,7 +168,7 @@ Planning, TDD, code review, debugging, refactoring, git, frameworks and language
 
 Security audits, pentesting, bug bounty, vulnerability scanning, secrets, cryptography
 
-849 skills, 286 verified main copies. Top picks:
+852 skills, 287 verified main copies. Top picks:
 
 - **security-audit** — Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. U  `cloudflare/security-audit-skill:bench/audit-variants/lean`
 - **egm-bootstrap** — Bootstrap directory README.md files across a repository subtree.  `google/elephant-goldfish-model:skills/egm-bootstrap`
@@ -195,13 +195,10 @@ Security audits, pentesting, bug bounty, vulnerability scanning, secrets, crypto
 
 Persistent memory, Obsidian and second brain, wikis, knowledge bases, context management
 
-791 skills, 347 verified main copies. Top picks:
+795 skills, 349 verified main copies. Top picks:
 
 - **context-loader** — Search memories from earlier Pi sessions in this repository. Use it when earlier work may already explain the   `mem0ai/mem0:integrations/pi-agent-plugin/skills/context-loader`
-- **defuddle** — Extract clean Markdown from HTML pages with Defuddle CLI.  `obsidianmd/obsidian-skills:plugins/obsidian/skills/defuddle`
 - **forget** — Delete the Mem0 memories stored for this repository and this user. Use when the user asks to forget, clear, wi  `mem0ai/mem0:integrations/antigravity-plugin/skills/forget`
-- **json-canvas** — Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with   `obsidianmd/obsidian-skills:plugins/obsidian/skills/json-canvas`
-- **knap** — Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap temp  `obsidianmd/obsidian-skills:plugins/obsidian/skills/knap`
 - **mem0-context-loader** — Search memories from earlier OpenCode sessions in this repository. Use it when earlier work may already explai  `mem0ai/mem0:integrations/opencode-plugin/opencode-skills/mem0-context-loader`
 - **mem0-forget** — Deletes memories by search query or memory ID with confirmation before removal. Use when removing outdated dec  `mem0ai/mem0:integrations/opencode-plugin/opencode-skills/mem0-forget`
 - **mem0-remember** — Stores a memory verbatim from user input with appropriate type classification and metadata. Use when the user   `mem0ai/mem0:integrations/opencode-plugin/opencode-skills/mem0-remember`
@@ -210,19 +207,22 @@ Persistent memory, Obsidian and second brain, wikis, knowledge bases, context ma
 - **mem0-status** — Diagnoses mem0 connectivity, API key validity, and memory read/write functionality. Use when memory operations  `mem0ai/mem0:integrations/opencode-plugin/opencode-skills/mem0-status`
 - **mem0-tour** — Browses all stored memories grouped by category with full content display. Use when reviewing all project memo  `mem0ai/mem0:integrations/opencode-plugin/opencode-skills/mem0-tour`
 - **memory-triage** — Persistent long-term memory protocol powered by mem0. Evaluate conversations for durable facts worth storing v  `mem0ai/mem0:integrations/openclaw/skills/memory-triage`
-- **obsidian-bases** — Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working wi  `obsidianmd/obsidian-skills:plugins/obsidian/skills/obsidian-bases`
-- **obsidian-cli** — Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, propert  `obsidianmd/obsidian-skills:plugins/obsidian/skills/obsidian-cli`
-- **obsidian-headless** — Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app.  `obsidianmd/obsidian-skills:plugins/obsidian/skills/obsidian-headless`
-- **obsidian-markdown** — Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-sp  `obsidianmd/obsidian-skills:plugins/obsidian/skills/obsidian-markdown`
 - **pause** — Pause Mem0 memory capture on this machine. Use when the user wants to stop memories being recorded, for exampl  `mem0ai/mem0:integrations/antigravity-plugin/skills/pause`
 - **remember** — Acknowledge a "remember this" request and make sure it is captured well. Use when the user explicitly asks to   `mem0ai/mem0:integrations/antigravity-plugin/skills/remember`
 - **status** — Show whether Mem0 memory is working in this repository, covering configuration, capture state, pending flushes  `mem0ai/mem0:integrations/antigravity-plugin/skills/status`
+- **tour** — Browses all stored memories grouped by category with full content display. Use when reviewing all memories, ex  `mem0ai/mem0:integrations/pi-agent-plugin/skills/tour`
+- **defuddle** — Extract clean Markdown from HTML pages with Defuddle CLI.  `obsidianmd/obsidian-skills:plugins/obsidian/skills/defuddle`
+- **json-canvas** — Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with   `obsidianmd/obsidian-skills:plugins/obsidian/skills/json-canvas`
+- **knap** — Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap temp  `obsidianmd/obsidian-skills:plugins/obsidian/skills/knap`
+- **obsidian-bases** — Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working wi  `obsidianmd/obsidian-skills:plugins/obsidian/skills/obsidian-bases`
+- **obsidian-cli** — Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, propert  `obsidianmd/obsidian-skills:plugins/obsidian/skills/obsidian-cli`
+- **obsidian-headless** — Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app.  `obsidianmd/obsidian-skills:plugins/obsidian/skills/obsidian-headless`
 
 ## Research, Scraping & Data (`research`)
 
 Deep research, web search and scraping, data analysis, SQL, RAG, reports
 
-1,345 skills, 626 verified main copies. Top picks:
+1,363 skills, 632 verified main copies. Top picks:
 
 - **deep-research** — Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search,  `google-gemini/demolab:skills/deep-research`
 - **data-table-manager** — Load before calling the data table tools or parse-file. Use for natural standalone requests like "what data ta  `n8n-io/n8n:packages/@n8n/instance-ai/skills/data-table-manager`
@@ -249,7 +249,7 @@ Deep research, web search and scraping, data analysis, SQL, RAG, reports
 
 PDF, Word, Excel, PowerPoint, Google Workspace, email, calendar, documents
 
-1,169 skills, 630 verified main copies. Top picks:
+1,172 skills, 630 verified main copies. Top picks:
 
 - **gws-admin-reports** — Google Workspace Admin SDK: Audit logs and usage reports.  `googleworkspace/cli:skills/gws-admin-reports`
 - **gws-calendar** — Google Calendar: Manage calendars and events.  `googleworkspace/cli:skills/gws-calendar`
@@ -276,7 +276,7 @@ PDF, Word, Excel, PowerPoint, Google Workspace, email, calendar, documents
 
 Azure, AWS, GCP, Cloudflare, Firebase, deploys, containers, infrastructure, GPUs
 
-2,123 skills, 942 verified main copies. Top picks:
+2,125 skills, 944 verified main copies. Top picks:
 
 - **deploy-to-vercel** — Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app"  `vercel-labs/agent-skills:skills/deploy-to-vercel`
 - **vercel-cli-with-tokens** — Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using   `vercel-labs/agent-skills:skills/vercel-cli-with-tokens`
@@ -290,6 +290,7 @@ Azure, AWS, GCP, Cloudflare, Firebase, deploys, containers, infrastructure, GPUs
 - **firebase-analytics** — Comprehensive guide for Google Analytics for Firebase (GA4F), including base setup, SDK initialization, screen  `firebase/agent-skills:skills/firebase-analytics`
 - **firebase-app-hosting-basics** — Deploys and manages full-stack web applications (Next.js, Angular) with Server-Side Rendering (SSR) using Fire  `firebase/agent-skills:skills/firebase-app-hosting-basics`
 - **firebase-auth-basics** — Guide for setting up and using Firebase Authentication. Use this skill when the user's app requires user sign-  `firebase/agent-skills:skills/firebase-auth-basics`
+- **firebase-basics** — Provides foundational Firebase CLI setup, CLI installation, version checks (`firebase-tools@latest --version`)  `firebase/agent-skills:skills/firebase-basics`
 - **firebase-crashlytics** — Comprehensive guide for Firebase Crashlytics on Android, iOS, and Web (Public Preview), including provisioning  `firebase/agent-skills:skills/firebase-crashlytics`
 - **firebase-data-connect** — Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL securely. Use whe  `firebase/agent-skills:skills/firebase-data-connect-basics`
 - **firebase-firestore** — Sets up, manages, queries, and configures Cloud Firestore databases (Standard/Enterprise edition), including d  `firebase/agent-skills:skills/firebase-firestore`
@@ -297,13 +298,12 @@ Azure, AWS, GCP, Cloudflare, Firebase, deploys, containers, infrastructure, GPUs
 - **firebase-remote-config-basics** — Manages Firebase Remote Config templates, feature flags, loading strategies, and SDKs (Android, iOS). Use when  `firebase/agent-skills:skills/firebase-remote-config-basics`
 - **firebase-security-rules-auditor** — Audits Firebase (Firestore, Cloud Storage) security rules for vulnerabilities, privilege escalation, role bypa  `firebase/agent-skills:skills/firebase-security-rules-auditor`
 - **firebase-ssr** — Guides using the Firebase JS SDK in Server-Side Rendering (SSR) environments with per-request isolation, serve  `firebase/agent-skills:skills/firebase-ssr`
-- **firestore-rules-creation** — Designs, authors, refactors, and hardens production-grade Cloud Firestore Security Rules (firestore.rules). IM  `firebase/agent-skills:skills/firestore-rules-creation`
 
 ## AI Agents, LLMs & ML (`agents`)
 
 Agent design, prompting, evals, MCP, multi-agent orchestration, model training
 
-3,927 skills, 1,817 verified main copies. Top picks:
+3,934 skills, 1,820 verified main copies. Top picks:
 
 - **promptfoo-evals** — Write, refine, run, and QA promptfoo evaluation suites: promptfooconfig.yaml, prompts, providers, vars, tests,  `promptfoo/promptfoo:.claude/skills/promptfoo-evals`
 - **redteam-plugin-development** — Standards for creating redteam plugins and graders. Use when creating new plugins, writing graders, or modifyi  `promptfoo/promptfoo:.agents/skills/redteam-plugin-development`
@@ -330,7 +330,7 @@ Agent design, prompting, evals, MCP, multi-agent orchestration, model training
 
 Trading, stocks, crypto, quant strategies, portfolios, financial analysis
 
-503 skills, 278 verified main copies. Top picks:
+506 skills, 279 verified main copies. Top picks:
 
 - **trader-alerts** — Price Alerts. Rings when a price, a stop or the opening bell hits. Turns the trade plan into three alerts in o  `jakeschincariol/day-trader-skill:trader-alerts`
 - **trader-analyst** — The Earnings Analyst. Reads a company's reported numbers straight from SEC EDGAR (XBRL company facts from its   `jakeschincariol/day-trader-skill:trader-analyst`
@@ -357,7 +357,7 @@ Trading, stocks, crypto, quant strategies, portfolios, financial analysis
 
 Startups, strategy, sales, CRM, pricing, hiring, careers, legal, operations
 
-1,470 skills, 653 verified main copies. Top picks:
+1,476 skills, 655 verified main copies. Top picks:
 
 - **egm** — Start or resume EGM from the user's task, project context, and available tools. Use when the user asks to use   `google/elephant-goldfish-model:skills/egm`
 - **egm-brainstorm** — Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked co  `google/elephant-goldfish-model:skills/egm-brainstorm`
@@ -384,8 +384,9 @@ Startups, strategy, sales, CRM, pricing, hiring, careers, legal, operations
 
 Everything that fits no other team
 
-2,274 skills, 810 verified main copies. Top picks:
+2,284 skills, 811 verified main copies. Top picks:
 
+- **antt** — Write, check and fix definitions and proofs in AnTT, a cubical type theory with Agda-like syntax. Use for .ant  `anthropics/rattle:skills/antt`
 - **chart-audit** — Check chart honesty. Use when the requested deliverable is annotated chart and discrepancies.  `monokernn/astra-6.3-toolkit:skills/chart-audit`
 - **content-creation-prototype** — Package a social visual. Use when the requested deliverable is a runnable content creation prototype with a sh  `monokernn/astra-6.3-toolkit:skills/content-creation-prototype`
 - **data-visualization-prototype** — Tell a story with data. Use when the requested deliverable is a runnable data visualization prototype with a s  `monokernn/astra-6.3-toolkit:skills/data-visualization-prototype`
@@ -405,4 +406,3 @@ Everything that fits no other team
 - **clawhub-calculus-lobster-teacher** — 高等数学智能课程助手 2.1：在 2.0 全栈能力上强化「认知高阶性」——分析、评价、创造与迁移； 同济七版 1–12 章；图谱 skillId 协同；题型级批改 + 高阶评分维度。  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/clawhub-calculus-lobster-teacher`
 - **clawhub-fenbi** — '粉笔公考备考助手。Use for: (1) 行测/申论备考规划与刷题策略（模块优先级/错题复盘法）, (2) 粉笔产品线选择——系统班/980/模考大赛怎么搭配, (3) 教资/事业编等考试路线规划。Fenbi civ  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/clawhub-fenbi`
 - **clawhub-homework** — Help students with assignments while building real understanding.  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/clawhub-homework`
-- **clawhub-ket** — Guides development of KET (A2 Key for Schools) exam preparation and English learning applications. Supports bo  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/clawhub-ket`
