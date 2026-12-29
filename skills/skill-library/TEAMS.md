@@ -1,12 +1,12 @@
 # Teams
 
-Generated 2026-12-28 from https://go.nicksaraev.com/resources.json.
+Generated 2026-12-29 from https://go.nicksaraev.com/resources.json.
 
 ## Design, UI & Brand (`design`)
 
 UI/UX polish, frontend design, brand identity, logos, icons, posters, slides, diagrams
 
-3,323 skills, 1,374 verified main copies. Top picks:
+3,336 skills, 1,379 verified main copies. Top picks:
 
 - **a11y-debugging** — Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines. Use when  `chromedevtools/chrome-devtools-mcp:skills/a11y-debugging`
 - **brand-guidelines** — Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having   `anthropics/skills:skills/brand-guidelines`
@@ -20,20 +20,20 @@ UI/UX polish, frontend design, brand identity, logos, icons, posters, slides, di
 - **theme-factory** — Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing page  `anthropics/skills:skills/theme-factory`
 - **troubleshooting** — Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues. Trigger this skill wh  `chromedevtools/chrome-devtools-mcp:skills/troubleshooting`
 - **web-artifacts-builder** — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web tech  `anthropics/skills:skills/web-artifacts-builder`
+- **vercel-composition-patterns** — React composition patterns that scale. Use when refactoring components with boolean prop proliferation, buildi  `vercel-labs/agent-skills:skills/composition-patterns`
+- **web-design-guidelines** — Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility  `vercel-labs/agent-skills:skills/web-design-guidelines`
+- **writing-guidelines** — Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style"  `vercel-labs/agent-skills:skills/writing-guidelines`
 - **design-md** — Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files  `google-labs-code/stitch-skills:plugins/stitch-utilities/skills/design-md`
 - **enhance-prompt** — Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords,   `google-labs-code/stitch-skills:plugins/stitch-utilities/skills/enhance-prompt`
 - **react-vite-dashboard** — Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DES  `google-labs-code/stitch-skills:plugins/stitch-build/skills/react-vite-dashboard`
 - **shadcn-ui** — Expert guidance for integrating and building applications with shadcn/ui components, including component disco  `google-labs-code/stitch-skills:plugins/stitch-build/skills/shadcn-ui`
 - **site-md** — Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the   `google-labs-code/stitch-skills:plugins/stitch-utilities/skills/site-md`
-- **stitch-loop** — Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern  `google-labs-code/stitch-skills:plugins/stitch-utilities/skills/stitch-loop`
-- **stitch::code-to-design** — Convert frontend code (Vite, React, Angular, Vue, etc.) to a Stitch Design by chaining static HTML extraction,  `google-labs-code/stitch-skills:plugins/stitch-design/skills/code-to-design`
-- **stitch::extract-design-md** — Extract a comprehensive design system (DESIGN.md) directly from frontend source code — React, Vue, Svelte, Ang  `google-labs-code/stitch-skills:plugins/stitch-design/skills/extract-design-md`
 
 ## Video, Motion & Animation (`video`)
 
 Video editing and generation, motion graphics, animation, Remotion, reels, captions
 
-1,821 skills, 778 verified main copies. Top picks:
+1,842 skills, 795 verified main copies. Top picks:
 
 - **agent-wrapped** — Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”,  `heygen-com/hyperframes:skills/community/agent-wrapped`
 - **canopy-part-title** — Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variable  `heygen-com/hyperframes:registry/blocks/canopy-part-title`
@@ -60,7 +60,7 @@ Video editing and generation, motion graphics, animation, Remotion, reels, capti
 
 Blender, Unity, Unreal, Godot, Roblox, game dev, sprites, CAD/BIM, 3D printing
 
-1,527 skills, 684 verified main copies. Top picks:
+1,540 skills, 697 verified main copies. Top picks:
 
 - **using-unity** — Index of Unity's full library of skills and guides, with every skill's description and file. Make sure to use   `unity-technologies/unity-agent-plugin:skills/using-unity`
 - **blender-addon-development** — Write or debug a Blender add-on or extension with an operator, panel, bpy.props, preferences or modal tools. U  `el4cteo/blender-skills:skills/blender-addon-development`
@@ -87,7 +87,7 @@ Blender, Unity, Unreal, Godot, Roblox, game dev, sprites, CAD/BIM, 3D printing
 
 Image generation and editing, thumbnails, music, voice, TTS, sound, podcasts
 
-757 skills, 337 verified main copies. Top picks:
+792 skills, 369 verified main copies. Top picks:
 
 - **9router** — Entry point for 9Router — local/remote AI gateway with OpenAI-compatible REST for chat, image, TTS, embeddings  `decolua/9router:skills/9router`
 - **9router-image** — Generate images via 9Router /v1/images/generations using OpenAI / Gemini Imagen / DALL-E / FLUX / MiniMax / SD  `decolua/9router:skills/9router-image`
@@ -114,7 +114,7 @@ Image generation and editing, thumbnails, music, voice, TTS, sound, podcasts
 
 SEO/AEO, ads, copywriting, social media content, hooks, growth, launches
 
-1,587 skills, 643 verified main copies. Top picks:
+1,681 skills, 681 verified main copies. Top picks:
 
 - **ads** — When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on t  `coreyhaines31/marketingskills:skills/ads`
 - **ai-visibility-audit** — Audit how a brand shows up in AI answers about its market and deliver a short report on the few changes most l  `every-app/open-seo:.agents/skills/ai-visibility-audit`
@@ -141,7 +141,7 @@ SEO/AEO, ads, copywriting, social media content, hooks, growth, launches
 
 Planning, TDD, code review, debugging, refactoring, git, frameworks and languages
 
-6,593 skills, 2,764 verified main copies. Top picks:
+6,610 skills, 2,769 verified main copies. Top picks:
 
 - **chrome-extensions** — Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to  `googlechrome/modern-web-guidance:skills/chrome-extensions`
 - **context7-cli** — Use the ctx7 CLI to fetch library documentation and configure Context7 MCP. Activate when the user mentions "c  `upstash/context7:skills/context7-cli`
@@ -162,13 +162,13 @@ Planning, TDD, code review, debugging, refactoring, git, frameworks and language
 - **n8n:public-api** — Adds, migrates, or updates n8n Public API v1 endpoints with @PublicApiController — public DTOs, API-key and RB  `n8n-io/n8n:.agents/skills/public-api`
 - **n8n:reproduce-bug** — Reproduce a bug from a Linear ticket with a failing test. Expects the full ticket context (title, description,  `n8n-io/n8n:.agents/skills/reproduce-bug`
 - **n8n:telemetry** — Guides adding, changing, and reviewing telemetry through the `@n8n/telemetry` event registry. Use when working  `n8n-io/n8n:.agents/skills/telemetry`
-- **context7-docs** — Fetch up-to-date documentation and code examples for any library, framework, SDK, CLI tool, or cloud service.   `upstash/context7:packages/pi/skills/context7-docs`
+- **calcom** — Work with Cal.com scheduling through the Cal.com MCP server: check availability, create, reschedule, cancel an  `xai-org/plugin-marketplace:external_plugins/calcom/skills/calcom`
 
 ## Security & Pentesting (`security`)
 
 Security audits, pentesting, bug bounty, vulnerability scanning, secrets, cryptography
 
-852 skills, 287 verified main copies. Top picks:
+858 skills, 288 verified main copies. Top picks:
 
 - **security-audit** — Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. U  `cloudflare/security-audit-skill:bench/audit-variants/lean`
 - **egm-bootstrap** — Bootstrap directory README.md files across a repository subtree.  `google/elephant-goldfish-model:skills/egm-bootstrap`
@@ -195,7 +195,7 @@ Security audits, pentesting, bug bounty, vulnerability scanning, secrets, crypto
 
 Persistent memory, Obsidian and second brain, wikis, knowledge bases, context management
 
-795 skills, 349 verified main copies. Top picks:
+797 skills, 351 verified main copies. Top picks:
 
 - **context-loader** — Search memories from earlier Pi sessions in this repository. Use it when earlier work may already explain the   `mem0ai/mem0:integrations/pi-agent-plugin/skills/context-loader`
 - **forget** — Delete the Mem0 memories stored for this repository and this user. Use when the user asks to forget, clear, wi  `mem0ai/mem0:integrations/antigravity-plugin/skills/forget`
@@ -222,7 +222,7 @@ Persistent memory, Obsidian and second brain, wikis, knowledge bases, context ma
 
 Deep research, web search and scraping, data analysis, SQL, RAG, reports
 
-1,363 skills, 632 verified main copies. Top picks:
+1,371 skills, 639 verified main copies. Top picks:
 
 - **deep-research** — Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search,  `google-gemini/demolab:skills/deep-research`
 - **data-table-manager** — Load before calling the data table tools or parse-file. Use for natural standalone requests like "what data ta  `n8n-io/n8n:packages/@n8n/instance-ai/skills/data-table-manager`
@@ -249,7 +249,7 @@ Deep research, web search and scraping, data analysis, SQL, RAG, reports
 
 PDF, Word, Excel, PowerPoint, Google Workspace, email, calendar, documents
 
-1,172 skills, 630 verified main copies. Top picks:
+1,273 skills, 663 verified main copies. Top picks:
 
 - **gws-admin-reports** — Google Workspace Admin SDK: Audit logs and usage reports.  `googleworkspace/cli:skills/gws-admin-reports`
 - **gws-calendar** — Google Calendar: Manage calendars and events.  `googleworkspace/cli:skills/gws-calendar`
@@ -278,11 +278,6 @@ Azure, AWS, GCP, Cloudflare, Firebase, deploys, containers, infrastructure, GPUs
 
 2,125 skills, 944 verified main copies. Top picks:
 
-- **deploy-to-vercel** — Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app"  `vercel-labs/agent-skills:skills/deploy-to-vercel`
-- **vercel-cli-with-tokens** — Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using   `vercel-labs/agent-skills:skills/vercel-cli-with-tokens`
-- **vercel-optimize** — Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, an  `vercel-labs/agent-skills:skills/vercel-optimize`
-- **neon** — Overview of the Neon platform for apps and agents, spanning Postgres, Auth, Data API, and the new services: Ob  `xai-org/plugin-marketplace:external_plugins/neon/skills/neon`
-- **neon-postgres** — Guides and best practices for working with Neon Serverless Postgres. Covers setup, connection methods, branchi  `xai-org/plugin-marketplace:external_plugins/neon/skills/neon-postgres`
 - **cloudflare-app-bootstrap** — Get a Cloudflare Workers app to a working local request by connecting its bindings, secrets, and initial data,  `cloudflare/skills:skills/cloudflare-app-bootstrap`
 - **cloudflare-one** — Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-  `cloudflare/skills:skills/cloudflare-one`
 - **cloudflare-one-migrations** — Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mappi  `cloudflare/skills:skills/cloudflare-one-migrations`
@@ -290,7 +285,6 @@ Azure, AWS, GCP, Cloudflare, Firebase, deploys, containers, infrastructure, GPUs
 - **firebase-analytics** — Comprehensive guide for Google Analytics for Firebase (GA4F), including base setup, SDK initialization, screen  `firebase/agent-skills:skills/firebase-analytics`
 - **firebase-app-hosting-basics** — Deploys and manages full-stack web applications (Next.js, Angular) with Server-Side Rendering (SSR) using Fire  `firebase/agent-skills:skills/firebase-app-hosting-basics`
 - **firebase-auth-basics** — Guide for setting up and using Firebase Authentication. Use this skill when the user's app requires user sign-  `firebase/agent-skills:skills/firebase-auth-basics`
-- **firebase-basics** — Provides foundational Firebase CLI setup, CLI installation, version checks (`firebase-tools@latest --version`)  `firebase/agent-skills:skills/firebase-basics`
 - **firebase-crashlytics** — Comprehensive guide for Firebase Crashlytics on Android, iOS, and Web (Public Preview), including provisioning  `firebase/agent-skills:skills/firebase-crashlytics`
 - **firebase-data-connect** — Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL securely. Use whe  `firebase/agent-skills:skills/firebase-data-connect-basics`
 - **firebase-firestore** — Sets up, manages, queries, and configures Cloud Firestore databases (Standard/Enterprise edition), including d  `firebase/agent-skills:skills/firebase-firestore`
@@ -298,12 +292,18 @@ Azure, AWS, GCP, Cloudflare, Firebase, deploys, containers, infrastructure, GPUs
 - **firebase-remote-config-basics** — Manages Firebase Remote Config templates, feature flags, loading strategies, and SDKs (Android, iOS). Use when  `firebase/agent-skills:skills/firebase-remote-config-basics`
 - **firebase-security-rules-auditor** — Audits Firebase (Firestore, Cloud Storage) security rules for vulnerabilities, privilege escalation, role bypa  `firebase/agent-skills:skills/firebase-security-rules-auditor`
 - **firebase-ssr** — Guides using the Firebase JS SDK in Server-Side Rendering (SSR) environments with per-request isolation, serve  `firebase/agent-skills:skills/firebase-ssr`
+- **firestore-rules-creation** — Designs, authors, refactors, and hardens production-grade Cloud Firestore Security Rules (firestore.rules). IM  `firebase/agent-skills:skills/firestore-rules-creation`
+- **frameworks-on-cloudflare** — Build, migrate, and deploy web-framework applications on Cloudflare Workers. Use when a framework project such  `cloudflare/skills:skills/frameworks-on-cloudflare`
+- **gateway-workers** — Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including t  `cloudflare/skills:skills/gateway-workers`
+- **k2** — Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. Use for stream setup, producing from Workers   `cloudflare/skills:skills/k2`
+- **nextjs-on-cloudflare** — Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project  `cloudflare/skills:skills/nextjs-on-cloudflare`
+- **sandbox-migrate-to-next** — Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview).  `cloudflare/skills:skills/sandbox-migrate-to-next`
 
 ## AI Agents, LLMs & ML (`agents`)
 
 Agent design, prompting, evals, MCP, multi-agent orchestration, model training
 
-3,934 skills, 1,820 verified main copies. Top picks:
+3,981 skills, 1,838 verified main copies. Top picks:
 
 - **promptfoo-evals** — Write, refine, run, and QA promptfoo evaluation suites: promptfooconfig.yaml, prompts, providers, vars, tests,  `promptfoo/promptfoo:.claude/skills/promptfoo-evals`
 - **redteam-plugin-development** — Standards for creating redteam plugins and graders. Use when creating new plugins, writing graders, or modifyi  `promptfoo/promptfoo:.agents/skills/redteam-plugin-development`
@@ -316,6 +316,7 @@ Agent design, prompting, evals, MCP, multi-agent orchestration, model training
 - **retail-product-search** — Creates product search agents with semantic search and RAG on Google Cloud (Vector Search on Gemini Enterprise  `google/adk-recipes:plugins/retail/skills/product-search`
 - **retail-virtual-tryon** — Creates virtual try-on agents supporting image and video (catwalk animation) try-ons on Google Cloud (Gemini i  `google/adk-recipes:plugins/retail/skills/virtual-tryon`
 - **agents-cli-aqua** — Work with the Ambient Quality Agent (AQuA) added to this agents-cli project: augment the agents-cli agent with  `google/adk-recipes:core/python/ambient-quality-agent/skills/agents-cli-aqua`
+- **computer-use** — Control a live desktop via adk-computer-use. Use when operating native app GUIs, pointing or annotating on scr  `google/adk-recipes:core/go/computer-use/skills/computer-use`
 - **approvals** — What to do when a tool call is paused for the user's approval or declined (sending, inviting, deleting, postin  `google/adk-recipes:core/python/adk-voice-agent/sandbox/skills/approvals`
 - **blog-writer** — Blog post writing skill with structure templates and style guidelines. Guides the agent through writing well-s  `google/adk-recipes:contrib/python/agent-skills-tutorial/app/skills/blog-writer`
 - **connected-apps-mcp** — The `voice_agent` MCP server: the user's connected apps (Calendar, Gmail, Drive, Docs, Sheets, Slides, GitHub)  `google/adk-recipes:core/python/adk-voice-agent/sandbox/skills/connected-apps-mcp`
@@ -324,13 +325,12 @@ Agent design, prompting, evals, MCP, multi-agent orchestration, model training
 - **match-settings-to-the-task** — Adjust your own Codex settings to match the task. Use when the user asks for a settings change or their goals   `openai/codex:codex-rs/skills/src/assets/samples/match-settings-to-the-task`
 - **recommendations** — How to suggest options that fit the user and don't repeat earlier ones (meals, restaurants, trips, activities,  `google/adk-recipes:core/python/adk-voice-agent/sandbox/skills/recommendations`
 - **review-agent** — Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use w  `openai/codex:codex-rs/skills/src/assets/samples/review-agent`
-- **token-skill** — Use this skill when the user explicitly asks to use token-skill and wants the special token.  `promptfoo/promptfoo:examples/openai-codex-sdk/skills/sample-project/.agents/skills/token-skill`
 
 ## Finance & Trading (`finance`)
 
 Trading, stocks, crypto, quant strategies, portfolios, financial analysis
 
-506 skills, 279 verified main copies. Top picks:
+508 skills, 284 verified main copies. Top picks:
 
 - **trader-alerts** — Price Alerts. Rings when a price, a stop or the opening bell hits. Turns the trade plan into three alerts in o  `jakeschincariol/day-trader-skill:trader-alerts`
 - **trader-analyst** — The Earnings Analyst. Reads a company's reported numbers straight from SEC EDGAR (XBRL company facts from its   `jakeschincariol/day-trader-skill:trader-analyst`
@@ -357,7 +357,7 @@ Trading, stocks, crypto, quant strategies, portfolios, financial analysis
 
 Startups, strategy, sales, CRM, pricing, hiring, careers, legal, operations
 
-1,476 skills, 655 verified main copies. Top picks:
+1,497 skills, 661 verified main copies. Top picks:
 
 - **egm** — Start or resume EGM from the user's task, project context, and available tools. Use when the user asks to use   `google/elephant-goldfish-model:skills/egm`
 - **egm-brainstorm** — Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked co  `google/elephant-goldfish-model:skills/egm-brainstorm`
@@ -384,9 +384,8 @@ Startups, strategy, sales, CRM, pricing, hiring, careers, legal, operations
 
 Everything that fits no other team
 
-2,284 skills, 811 verified main copies. Top picks:
+2,327 skills, 834 verified main copies. Top picks:
 
-- **antt** — Write, check and fix definitions and proofs in AnTT, a cubical type theory with Agda-like syntax. Use for .ant  `anthropics/rattle:skills/antt`
 - **chart-audit** — Check chart honesty. Use when the requested deliverable is annotated chart and discrepancies.  `monokernn/astra-6.3-toolkit:skills/chart-audit`
 - **content-creation-prototype** — Package a social visual. Use when the requested deliverable is a runnable content creation prototype with a sh  `monokernn/astra-6.3-toolkit:skills/content-creation-prototype`
 - **data-visualization-prototype** — Tell a story with data. Use when the requested deliverable is a runnable data visualization prototype with a s  `monokernn/astra-6.3-toolkit:skills/data-visualization-prototype`
@@ -406,3 +405,4 @@ Everything that fits no other team
 - **clawhub-calculus-lobster-teacher** — 高等数学智能课程助手 2.1：在 2.0 全栈能力上强化「认知高阶性」——分析、评价、创造与迁移； 同济七版 1–12 章；图谱 skillId 协同；题型级批改 + 高阶评分维度。  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/clawhub-calculus-lobster-teacher`
 - **clawhub-fenbi** — '粉笔公考备考助手。Use for: (1) 行测/申论备考规划与刷题策略（模块优先级/错题复盘法）, (2) 粉笔产品线选择——系统班/980/模考大赛怎么搭配, (3) 教资/事业编等考试路线规划。Fenbi civ  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/clawhub-fenbi`
 - **clawhub-homework** — Help students with assignments while building real understanding.  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/clawhub-homework`
+- **clawhub-ket** — Guides development of KET (A2 Key for Schools) exam preparation and English learning applications. Supports bo  `hkuds/deeptutor:eduhub/skills/registry.official.deeptutor/clawhub-ket`
