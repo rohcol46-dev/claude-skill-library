@@ -7,7 +7,7 @@ description: Load any of 13,500+ community skills on demand, or create a missing
 
 One skill that stands in for all the others: nothing else needs to be installed, so session start stays light,
 and every skill is fetched only when a task needs it.
-<!-- STATS:START -->30,538 skills from 589 repos (13,261 verified main copies), index of 2026-12-29<!-- STATS:END -->
+<!-- STATS:START -->30,865 skills from 624 repos (13,436 verified main copies), index of 2026-12-30<!-- STATS:END -->
 
 Run the CLI that sits next to this file: `python3 <this folder>/lib.py ...` (on Windows `py -3 <this folder>\lib.py ...`).
 It needs Python 3.8+ and git, and downloads from github.com only.
@@ -32,21 +32,21 @@ Tell the user in one line which skill you loaded (name and id) so they can see w
 <!-- TEAMS:START -->
 | Team | Covers | Skills | Verified | Examples |
 |---|---|---|---|---|
-| `design` | Design, UI & Brand | 3,336 | 1,379 | a11y-debugging, brand-guidelines, canvas-design, chrome-devtools, frontend-design |
-| `video` | Video, Motion & Animation | 1,842 | 795 | agent-wrapped, canopy-part-title, changelog-video, cut-the-curve, hyperframes |
-| `3d-games` | 3D, Games & CAD | 1,540 | 697 | using-unity, blender-addon-development, blender-asset-qa, blender-camera-framing, blender-character-rigging |
-| `media` | Image, Audio & Music | 792 | 369 | 9router, 9router-image, 9router-stt, 9router-tts, genie-4-live-world |
-| `marketing` | Marketing, SEO & Social | 1,681 | 681 | ads, ai-visibility-audit, aso, attribution, community-marketing |
-| `coding` | Coding & Engineering Workflow | 6,610 | 2,769 | chrome-extensions, context7-cli, context7-mcp, find-docs, gemini-api-dev |
-| `security` | Security & Pentesting | 858 | 288 | security-audit, egm-bootstrap, define-goal, security-ownership-map, security-threat-model |
-| `memory` | Memory, Notes & Knowledge | 797 | 351 | context-loader, forget, mem0-context-loader, mem0-forget, mem0-remember |
-| `research` | Research, Scraping & Data | 1,371 | 639 | deep-research, data-table-manager, content-research-writer, rca, nature-academic-search |
-| `docs` | Docs, Office & Productivity | 1,273 | 663 | gws-admin-reports, gws-calendar, gws-calendar-agenda, gws-calendar-insert, gws-chat |
-| `cloud` | Cloud, DevOps & Platforms | 2,125 | 944 | cloudflare-app-bootstrap, cloudflare-one, cloudflare-one-migrations, firebase-ai-logic-basics, firebase-analytics |
-| `agents` | AI Agents, LLMs & ML | 3,981 | 1,838 | promptfoo-evals, redteam-plugin-development, search-params, discount-review, promptfoo-enterprise-scan-template |
-| `finance` | Finance & Trading | 508 | 284 | trader-alerts, trader-analyst, trader-broker, trader-budget, trader-entry |
-| `business` | Business, Career & Strategy | 1,497 | 661 | egm, egm-brainstorm, egm-in-chat, egm-resolve, discernment-nudge |
-| `misc` | Misc & Utilities | 2,327 | 834 | chart-audit, content-creation-prototype, data-visualization-prototype, experimental-prototype, focus-audit |
+| `design` | Design, UI & Brand | 3,378 | 1,405 | a11y-debugging, brand-guidelines, canvas-design, chrome-devtools, frontend-design |
+| `video` | Video, Motion & Animation | 1,861 | 806 | agent-wrapped, canopy-part-title, changelog-video, cut-the-curve, hyperframes |
+| `3d-games` | 3D, Games & CAD | 1,610 | 722 | using-unity, bits-and-bolts, blender-addon-development, blender-anything, blender-asset-qa |
+| `media` | Image, Audio & Music | 800 | 372 | 9router, 9router-image, 9router-stt, 9router-tts, genie-4-live-world |
+| `marketing` | Marketing, SEO & Social | 1,693 | 690 | ad-creative, ads, ai-seo, ai-visibility-audit, aso |
+| `coding` | Coding & Engineering Workflow | 6,732 | 2,848 | chrome-extensions, context7-cli, context7-mcp, cordis-styling-nitpicking, dsh-ci-test-reliability |
+| `security` | Security & Pentesting | 859 | 289 | security-audit, egm-bootstrap, define-goal, security-ownership-map, security-threat-model |
+| `memory` | Memory, Notes & Knowledge | 800 | 352 | context-loader, defuddle, forget, json-canvas, knap |
+| `research` | Research, Scraping & Data | 1,381 | 637 | deep-research, data-table-manager, content-research-writer, rca, nature-academic-search |
+| `docs` | Docs, Office & Productivity | 1,279 | 667 | gws-admin-reports, gws-calendar, gws-calendar-agenda, gws-calendar-insert, gws-chat |
+| `cloud` | Cloud, DevOps & Platforms | 2,125 | 945 | deploy-to-vercel, vercel-cli-with-tokens, vercel-optimize, cloudflare-app-bootstrap, cloudflare-one |
+| `agents` | AI Agents, LLMs & ML | 4,008 | 1,847 | promptfoo-evals, redteam-plugin-development, search-params, discount-review, promptfoo-enterprise-scan-template |
+| `finance` | Finance & Trading | 517 | 290 | trader-alerts, trader-analyst, trader-broker, trader-budget, trader-entry |
+| `business` | Business, Career & Strategy | 1,499 | 662 | egm, egm-brainstorm, egm-in-chat, egm-resolve, doc-coauthoring |
+| `misc` | Misc & Utilities | 2,323 | 835 | chart-audit, content-creation-prototype, data-visualization-prototype, experimental-prototype, focus-audit |
 <!-- TEAMS:END -->
 
 ## Safety rules
